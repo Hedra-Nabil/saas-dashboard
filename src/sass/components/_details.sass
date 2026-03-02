@@ -1,0 +1,161 @@
+.details
+	&__profile
+		text-align: center
+	&__ava
+		position: relative
+		width: 108px
+		height: 108px
+		margin: 0 auto 20px
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 34px   
+		&:before
+			content: ""
+			position: absolute
+			top: -6px
+			right: -6px
+			width: 34px
+			height: 34px
+			border-radius: 50%
+			border: 6px solid $blue
+			background: $green
+	&__man
+		margin-bottom: 10px
+		+h1
+		+m
+			font-size: 22px
+	&__position
+		+display
+	&__control
+		display: flex
+		margin-top: 40px
+		+m
+			margin-top: 24px
+		.dropdown
+			margin-left: 10px
+			text-align: left
+		.dropdown__head
+			width: 58px
+			height: 58px
+			border: 2px solid rgba($white, .2)
+			border-radius: 12px 
+			transition: background .2s 
+			.icon
+				font-size: 18px
+				fill: $white
+			&:hover
+				border-color: transparent 
+				background: rgba($white, .2) 
+	&__control &__btn
+		min-width: auto 
+		padding: 0 12px 
+		flex-grow: 1
+	&__favorite
+		flex-shrink: 0
+		width: 58px
+		height: 58px
+		margin-left: 10px
+		border-radius: 12px  
+		background: rgba($white, .2) 
+		font-size: 0
+		transition: background .2s
+		.icon
+			font-size: 18px
+			fill: $white
+		&:hover
+			background: rgba($white, .3) 
+	&__list:not(.details__list_empty)
+		margin-top: 40px
+		padding-top: 40px
+		border-top: 1px solid rgba($white, .2)
+		+m 
+			margin-top: 32px
+			padding-top: 32px
+	&__item
+		display: flex
+		+nl
+			margin-bottom: 40px
+			+m
+				margin-bottom: 32px
+	&__icon
+		display: flex
+		justify-content: center
+		align-items: center
+		flex-shrink: 0
+		width: 38px
+		height: 38px
+		margin-right: 10px
+		border-radius: 10px
+		background: rgba($white, .2)
+		font-size: 0
+		.icon
+			font-size: 14px
+			fill: $white
+			&-email
+				font-size: 12px
+			&-add
+				font-size: 8px
+	&__box
+		margin-top: -2px
+	&__category
+		+label
+	&__item &__text
+		+display
+	&__section
+		margin-top: 40px
+		padding-top: 40px
+		border-top: 1px solid rgba($white, .2)
+	&__title
+		margin-bottom: 30px
+	&__link
+		position: relative
+		display: block
+		padding-right: 30px
+		+h4
+		color: $white
+		transition: color .2s
+		&:hover
+			color: rgba($white, .75) 
+		+nl
+			margin-bottom: 20px
+	&__counter
+		position: absolute
+		top: 50%
+		right: 0
+		transform: translateY(-50%)
+		min-width: 18px
+		padding: 0 3px 
+		background: $red
+		border-radius: 6px
+		text-align: center 
+		font-size: 8px
+		line-height: 18px
+		font-weight: 700
+	&__size
+		margin: -10px 0 40px 
+		+h1
+	&__parameters
+		display: flex
+		margin-bottom: 10px
+	&__percent
+		margin-right: auto
+		+display
+	&__residue
+		+h4
+	&__line
+		position: relative
+		height: 10px
+		background: rgba($black, .2)
+		border-radius: 5px
+	&__progress
+		position: absolute
+		top: 0
+		left: 0
+		bottom: 0
+		background: $green
+		border-radius: 5px  
+	+nl
+		margin-bottom: 60px
+		+m
+			margin-bottom: 40px

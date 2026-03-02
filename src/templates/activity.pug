@@ -1,0 +1,178 @@
+---
+title: Activity
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('', '', '', 'active')
+		.page__content
+			.page__center
+				+header
+				+notifications
+				+profile
+				.nav.js-nav
+					.nav__head.js-nav-head Activity
+					.nav__body.js-nav-body
+						a.nav__link(href="file-manager.html") File Manager
+						a.nav__link(href="folder-content.html") Folder Content
+						a.nav__link(href="file-upload.html") File Upload
+						a.nav__link(href="boards.html") Boards
+				.page__bg.bg.js-bg
+				.activity
+					.activity__date Today
+					.activity__list
+						.activity__item
+							.activity__icon
+								+i('save')
+							.activity__ava
+								img(src="img/ava-1.png" alt="")
+							.activity__details
+								.activity__line
+									.activity__man Marriet Miles
+									.activity__time 8:52 AM
+								.activity__text uploaded a new file
+								.files
+									.files__item
+										.files__icon
+											img(src="img/file-xl.svg" alt="")
+										.files__details
+											.files__name Analytics_report
+											.files__size 12mb Spreadsheet file
+										.files__actions
+											button.files__action
+												+i('download')
+											button.files__action
+												+i('share')
+											+dropdown
+						.activity__item
+							.activity__icon
+								+i('email')
+							.activity__ava
+								img(src="img/ava-2.png" alt="")
+							.activity__details
+								.activity__line
+									.activity__man Gunther Ackner
+									.activity__time 8:52 AM
+								.activity__text invited you to a new channel
+								.activity__row
+									.activity__box
+										.activity__title.h2 #Analytics 
+										.activity__users
+											.activity__user
+												img(src="img/ava-1.png" alt="")
+											.activity__user
+												img(src="img/ava-2.png" alt="")
+											.activity__user
+												img(src="img/ava-3.png" alt="")
+											.activity__counter +9
+									.activity__btns
+										button.activity__btn.btn.btn_blue.btn_small
+											+i('check')
+											| Accept
+										button.activity__btn.btn.btn_gray.btn_small 
+											+i('close')
+											| Ignore
+						.activity__item
+							.activity__icon
+								+i('arrows')
+							.activity__ava
+								img(src="img/ava-3.png" alt="")
+							.activity__details
+								.activity__line
+									.activity__man Billy Green
+									.activity__time 8:52 AM
+								.activity__text moved a task to pending
+						.activity__item
+							.activity__icon
+								+i('arrows')
+							.activity__ava
+								img(src="img/ava-4.png" alt="")
+							.activity__details
+								.activity__line
+									.activity__man Billy Green
+									.activity__time 8:52 AM
+								.activity__text moved a task to pending
+						.activity__item
+							.activity__icon
+								+i('email')
+							.activity__ava
+								img(src="img/ava-2.png" alt="")
+							.activity__details
+								.activity__line
+									.activity__man Margie Jutten
+									.activity__time 8:52 AM
+								.activity__text invited you to a new channel
+								.activity__row
+									.activity__box
+										.activity__title.h2 # Accounting
+										.activity__users
+											.activity__user
+												img(src="img/ava-1.png" alt="")
+											.activity__user
+												img(src="img/ava-2.png" alt="")
+											.activity__user
+												img(src="img/ava-3.png" alt="")
+											.activity__counter +9
+									.activity__btns
+										button.activity__btn.btn.btn_blue.btn_small
+											+i('check')
+											| Accept
+										button.activity__btn.btn.btn_gray.btn_small 
+											+i('close')
+											| Ignore
+
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.widgets__item
+					.widgets__title.h2 Team Members
+					.users
+						a.users__add(href="#")
+							.users__plus
+								+i('plus')
+							| Add New User 
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-1.png" alt="")
+							.users__man Cammy Hedling
+						a.users__item(href="#")
+							.users__ava
+								img(src="img/ava-4.png" alt="")
+							.users__man Gunther Ackner
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-5.png" alt="")
+							.users__man Margie Jutten
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-6.png" alt="")
+							.users__man Hubert Franck
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-7.png" alt="")
+							.users__man Meysam Nassour
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-8.png" alt="")
+							.users__man Tommy Dawson
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-9.png" alt="")
+							.users__man Isabelle Luna
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-10.png" alt="")
+							.users__man Ralph Guerrero
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-1.png" alt="")
+							.users__man Mina Fleming
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-3.png" alt="")
+							.users__man Cammy Hedling
+						a.users__item(href="#")
+							.users__ava
+								img(src="img/ava-4.png" alt="")
+							.users__man Gunther Ackner

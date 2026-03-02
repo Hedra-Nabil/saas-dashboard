@@ -1,0 +1,120 @@
+.sidebar
+	position: fixed
+	top: 0
+	left: 0
+	bottom: 0
+	z-index: 15
+	width: 165px
+	padding: 40px 
+	display: flex
+	flex-direction: column
+	align-items: center
+	background: $white
+	overflow: auto
+	-ms-overflow-style: none  // IE 10+
+	scrollbar-width: none  // Firefox
+	-webkit-overflow-scrolling: touch
+	&::-webkit-scrollbar
+		display: none
+	+w
+		width: 100px
+		padding: 40px 20px
+	+m
+		top: auto
+		left: 0
+		display: block
+		width: 100% 
+		padding: 25px 28px
+		border-radius: 32px 32px 0 0 
+		overflow: visible 
+	&__logo
+		display: inline-block
+		margin-bottom: 76px
+		font-size: 0
+		+w
+			margin-bottom: 40px
+		+m
+			display: none
+	&__menu
+		display: flex
+		flex-direction: column
+		align-items: center
+		margin-bottom: auto
+		+m
+			flex-direction: row
+			margin: 0
+	&__link
+		display: flex
+		justify-content: center
+		align-items: center
+		width: 48px
+		height: 48px
+		border-radius: 12px
+		background: $gray-light  
+		font-size: 0
+		transition: all .2s 
+		+m
+			width: 38px
+			height: 38px
+		.icon
+			font-size: 18px
+			fill: $gray
+			transition: fill .25s 
+			&-activity
+				font-size: 11px
+		&:hover,
+		&.active
+			background: $blue
+			.icon
+				fill: $white
+		+nl
+			margin-bottom: 36px
+			+w
+				margin-bottom: 24px
+			+m
+				margin: 0 auto 0 0 
+	.switch
+		margin-top: 60px
+		+m
+			display: none
+	&__logout
+		display: flex
+		justify-content: center
+		align-items: center
+		flex-shrink: 0 
+		width: 48px
+		height: 48px
+		margin-top: 20px
+		border-radius: 12px
+		border: 1px solid rgba($gray, .2) 
+		font-size: 0
+		transition: border-color .2s 
+		+m
+			display: none
+		.icon
+			font-size: 18px
+			fill: $gray
+			transition: fill .2s 
+		&:hover
+			border-color: $blue
+			.icon
+				fill: $blue
+
++dark
+	.sidebar
+		background: $dark
+		&__link
+			background: rgba($gray, .2)
+			.icon
+				fill: $white
+			&:hover,
+			&.active
+				background: $blue
+		&__logout
+			border-color: $border-dark 
+			.icon
+				fill: $white
+			&:hover
+				border-color: $white
+				
+

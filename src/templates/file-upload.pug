@@ -1,0 +1,94 @@
+---
+title: File upload
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('', '', '', 'active')
+		+notifications
+		+profile
+		.manager
+			.manager__sidebar
+				.nav.js-nav
+					.nav__head.js-nav-head File Upload
+					.nav__body.js-nav-body
+						a.nav__link(href="activity.html") Activity
+						a.nav__link(href="file-manager.html") File Manager
+						a.nav__link(href="folder-content.html") Folder Content
+						a.nav__link(href="boards.html") Boards
+				.manager__bg.bg.js-bg
+				.manager__category Folders
+					a.manager__plus(href='#')
+						+i('plus')
+				.manager__menu
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder.svg" alt="")
+						.manager__text Weekly Reports
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder-profile.svg" alt="")
+						.manager__text Resources
+					a.manager__item.active(href="#")
+						.manager__folder
+							img(src="img/folder-profile.svg" alt="")
+						.manager__text Client Assets
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder.svg" alt="")
+						.manager__text Project Overview
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder-profile.svg" alt="")
+						.manager__text Contracts
+			.manager__container
+				+header
+				.manager__wrapper
+					.manager__head
+						ul.manager__breadcrumbs
+							li
+								a.manager__link(href="#") Main Library
+									+i('arrow-next')
+							li Client Assets
+					.manager__body
+						.manager__section.manager__section_upload
+							.manager__title.h2.mobile-hide Files
+							.manager__files
+								.manager__box
+									.manager__icon
+										img(src="img/file-xl.svg" alt="")
+									.manager__info Uploading…
+									.manager__status 65% • 4 seconds left
+									.manager__statistics
+										.manager__line
+											.manager__progress(style="width: 65%;")
+										button.manager__close
+											+i('close')
+								.manager__box
+									.manager__icon
+										img(src="img/file-word.svg" alt="")
+									.manager__info Uploading…
+									.manager__status 65% • 4 seconds left
+									.manager__statistics
+										.manager__line
+											.manager__progress(style="width: 65%;")
+										button.manager__close
+											+i('close')
+								.manager__box
+									.manager__icon
+										img(src="img/file-presentation.svg" alt="")
+									.manager__info Uploading…
+									.manager__status 65% • 4 seconds left
+									.manager__statistics
+										.manager__line
+											.manager__progress(style="width: 65%;")
+										button.manager__close
+											+i('close')
+							.manager__upload
+								input.manager__load(type="file")
+								.manager__icon
+									+i('save')
+								.manager__text Drop your files here
+
+
+							

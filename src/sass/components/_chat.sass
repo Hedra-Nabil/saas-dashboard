@@ -1,0 +1,207 @@
+.chat
+	display: flex
+	+t
+		display: block
+	&__sidebar
+		flex-shrink: 0
+		width: 285px
+		height: 100vh
+		padding: 50px 40px 58px
+		overflow: auto 
+		background: $white
+		border-left: 1px solid $border  
+		+w
+			width: 270px
+			padding: 50px 32px 
+		+t
+			width: 100%
+			height: auto 
+			overflow: visible
+			padding: 16px 40px 40px
+			border: none 
+			background: none   
+		+m
+			padding: 0
+			border: none 
+	& > .header
+		display: none
+		+t
+			display: flex
+			margin-bottom: 0
+			padding: 28px 40px 
+		+m
+			padding: 23px 28px 
+	.nav
+		min-width: calc(100% + 40px)
+		margin-bottom: 30px
+		+t
+			min-width: 207px
+			margin-bottom: 16px
+		+m
+			margin-bottom: 16px
+	&__nav
+		display: none
+		justify-content: space-between
+		+m
+			display: flex
+			margin-bottom: 32px
+	&__nav &__link
+		position: relative
+		padding-bottom: 10px
+		+label
+		color: $gray 
+		&:before
+			content: ""
+			position: absolute
+			left: 50%
+			bottom: 0
+			transform: translateX(-50%)
+			width: 5px
+			height: 5px
+			background: $black
+			border-radius: 50%
+			opacity: 0
+			transition: opacity .2s
+		&.active
+			color: $black
+			&:before
+				opacity: 1
+	&__item
+		+nl
+			margin-bottom: 30px
+			padding-bottom: 20px
+			border-bottom: 1px solid $border
+			+m
+				margin: 0
+				padding: 0
+				border: none
+	&__container_tabs &__item 
+		+m
+			display: none 
+		&:nth-child(2)
+			+m
+				display: block
+	&__category
+		position: relative
+		margin-bottom: 20px
+		+label
+		color: $gray
+		+m
+			display: none
+	&__plus
+		position: absolute
+		top: 50%
+		right: -2px
+		padding: 5px 
+		transform: translateY(-50%)
+		font-size: 0
+		.icon
+			font-size: 12px
+			fill: $green
+			transition: transform .2s
+		&:hover .icon
+			transform: rotate(90deg)
+	&__group
+		margin-left: -10px
+		+t
+			margin: 0
+	&__group &__link,
+	&__user
+		position: relative
+		padding: 0 30px 0 10px
+		border-radius: 12px 
+		font-weight: 500 
+		color: $gray
+		transition: all .25s
+		+m
+			padding: 0 18px 
+		&.new
+			font-weight: 700
+			color: $black 
+		&:hover
+			color: $blue 
+		&.active
+			background: $blue
+			font-weight: 500 
+			color: $white   
+		+nl
+			margin-bottom: 10px
+	&__group &__link
+		display: block
+		+text-overflow
+		line-height: 40px
+		+t
+			background: $white 
+		+m
+			line-height: 56px
+	&__user
+		display: flex
+		align-items: center
+		height: 48px
+		padding-right: 40px
+		margin-right: -10px
+		+t
+			margin: 0
+			background: $white 
+	&__user &__counter
+		right: 10px
+		+t
+			right: 18px
+	&__ava
+		flex-shrink: 0
+		width: 28px
+		height: 28px
+		margin-right: 5px
+		font-size: 0
+		+t
+			margin-right: 10px
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 6px   
+	&__counter
+		position: absolute
+		top: 50%
+		right: 0
+		transform: translateY(-50%)
+		min-width: 18px
+		padding: 0 4px
+		border-radius: 6px
+		background: $red 
+		text-align: center
+		font-size: 8px 
+		font-weight: 700 
+		line-height: 18px
+		color: $white
+		+t
+			right: 18px 
+
++dark
+	.chat
+		&__sidebar
+			background: $dark
+			border-color: $border-dark
+			+t
+				background: none 
+		&__item
+			border-color: $border-dark
+		&__category
+			color: $gray-dark 
+		&__group .chat__link,
+		&__user
+			color: $gray-dark
+			+t
+				background: $dark 
+			&:hover,
+			&.new
+				color: $white
+			&.active
+				color: $white 
+				+t
+					background: $dark
+		&__nav .chat__link
+			color: $gray-dark
+			&:before
+				background: $white
+			&.active
+				color: $white 

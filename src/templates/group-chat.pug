@@ -1,0 +1,206 @@
+---
+title: Group chat
+---
+extends layouts/_layout
+block content
+	.page
+		+sidebar('', 'active')
+		+notifications
+		+profile
+		.page__container
+			.chat
+				+header(true)
+				.chat__sidebar
+					.nav.js-nav
+						.nav__head.js-nav-head Chat
+						.nav__body.js-nav-body
+							a.nav__link(href="inbox.html") Inbox
+					.chat__bg.bg.js-bg
+					.chat__nav
+						a.chat__link(href="#") Started
+						a.chat__link.active(href="#") Channels
+						a.chat__link(href="#") Direct Messages
+					.chat__container.chat__container_tabs
+						.chat__item
+							.chat__category Started
+							.chat__group
+								a.chat__link(href="#") # Welcome
+								a.chat__link(href="#") # What's New
+						.chat__item
+							.chat__category Channels
+								a.chat__plus(href='#')
+									+i('plus')
+							.chat__group
+								a.chat__link.new(href="#") # Announcements
+									.chat__counter 1
+								a.chat__link(href="#") # Sales
+								a.chat__link.new(href="#") # Marketing
+									.chat__counter 3
+								a.chat__link.active(href="#") # Analytics
+								a.chat__link(href="#") # Accounting
+						.chat__item
+							.chat__category Direct Messages
+								a.chat__plus(href='#')
+									+i('plus')
+							.chat__group
+								a.chat__user.new(href="#")
+									.chat__ava
+										img(src="img/ava-1.png" alt="")
+									.chat__man Cammy Hedling
+									.chat__counter 1
+								a.chat__user(href="#")
+									.chat__ava
+										img(src="img/ava-2.png" alt="")
+									.chat__man Gunther Ackner
+								a.chat__user(href="#")
+									.chat__ava
+										img(src="img/ava-3.png" alt="")
+									.chat__man Margie Jutten
+								a.chat__user.new(href="#")
+									.chat__ava
+										img(src="img/ava-4.png" alt="")
+									.chat__man Hubert Franck
+									.chat__counter 1
+								a.chat__user(href="#")
+									.chat__ava
+										img(src="img/ava-5.png" alt="")
+									.chat__man Meysam Nassour
+				.messenger
+					+header(true)
+					.messenger__head
+						button.messenger__back
+							+i('arrow-prev')
+						.messenger__title.h1 #Analytics
+						.messenger__actions
+							button.messenger__action
+								+i('star')
+							+dropdown
+					.messenger__list
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-6.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Leticia Saavedra
+									.messenger__time 4min
+								.messenger__text Happy Friday Team! Remember to share your reports to review before the end of the weekend and feel free to share your thoughts about it
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-7.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Edward Ford
+									.messenger__time 4min
+								.files
+									.files__item
+										.files__icon
+											img(src="img/file-xl.svg" alt="")
+										.files__details
+											.files__name Analytics_report
+											.files__size 12mb Spreadsheet file
+										.files__actions
+											button.files__action
+												+i('download')
+											button.files__action
+												+i('share')
+											+dropdown
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-8.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Anne Carry
+									.messenger__time  4min
+								.messenger__text I'll send you mine shortly, still working on it!
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-9.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Gunther Ackner
+									.messenger__time 4min
+								.messenger__gallery
+									.messenger__preview
+										img(src="img/messenger-pic-1.png" alt="")
+									.messenger__preview
+										img(src="img/messenger-pic-2.png" alt="")
+									.messenger__preview
+										img(src="img/messenger-pic-3.png" alt="")
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-10.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Devin Wong
+									.messenger__time 4min
+								.messenger__text I'm uploading mine! Tks
+					.messenger__load
+						.messenger__progress(style="width: 51%;")
+							.messenger__file analytics_report_xls
+							.messenger__percent 51%
+						button.messenger__close
+							+i('close')
+					.messenger__control
+						.messenger__form
+							button.messenger__add
+								+i('plus')
+							input.messenger__input(type="text" placeholder="Enter your message…")
+							button.messenger__smile
+								+i('smile')
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.widgets__item
+					.widgets__title.h2 Admin
+					.users
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-1.png" alt="")
+							.users__man Sara Scholz
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-2.png" alt="")
+							.users__man Gary Higgins
+				.widgets__item
+					.widgets__title.h2 Members
+					.users
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-3.png" alt="")
+							.users__man Cammy Hedling
+						a.users__item(href="#")
+							.users__ava
+								img(src="img/ava-4.png" alt="")
+							.users__man Gunther Ackner
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-5.png" alt="")
+							.users__man Margie Jutten
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-6.png" alt="")
+							.users__man Hubert Franck
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-7.png" alt="")
+							.users__man Meysam Nassour
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-8.png" alt="")
+							.users__man Tommy Dawson
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-9.png" alt="")
+							.users__man Isabelle Luna
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-10.png" alt="")
+							.users__man Ralph Guerrero
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-1.png" alt="")
+							.users__man Mina Fleming
+
+
+				

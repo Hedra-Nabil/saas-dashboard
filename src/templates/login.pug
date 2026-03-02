@@ -1,0 +1,43 @@
+---
+title: Login
+---
+extends layouts/_layout
+block content
+	.login
+		a.login__logo(href="index.html")
+			img(src="img/logo-full-white.svg" alt="")
+		.login__row
+			.login__col
+				a.login__logo(href="index.html")
+					img.login__pic.login__pic_black(src="img/logo-full.svg" alt="")
+					img.login__pic.login__pic_white(src="img/logo-white.svg" alt="")
+				.login__welcome.h2 Welcome Back!
+				.login__info Sign in to continue 
+				form.login__form
+					.login__fieldset
+						.login__field.field.success
+							.field__label email
+							.field__wrap
+								input.field__input(type="email")
+						.login__field.field
+							.field__label password
+							.field__wrap
+								input.field__input(type="password")
+								button.field__view.active
+									+i('eye')
+					a.login__link.mobile-hide(href="#") Forgot Password?
+					.login__btns
+						button.login__btn.btn.btn_wide.btn_blue Login
+						.text-center.mobile-show
+							a.login__link(href="#") Forgot Password?
+						button.login__btn.btn.btn_wide.btn_border Create an account
+			.login__col
+				.login__wrap
+					.login__icon
+						img(src="img/add-user.svg" alt="")
+					h1.login__title.h1 Experience matters for good applications.
+					.login__text The first is a non technical method which requires the use of adware removal software.
+
+
+
+

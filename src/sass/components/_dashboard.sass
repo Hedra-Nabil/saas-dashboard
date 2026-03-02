@@ -1,0 +1,410 @@
+.dashboard
+	&__row
+		display: flex
+		margin: 0 -15px
+		+t
+			margin: 0 -9px 
+		+m
+			display: block
+			margin: 0
+		+nl
+			margin-bottom: 30px
+			+t
+				margin-bottom: 18px
+		&_statistics
+			+m
+				display: flex
+				margin: 0 -28px
+				overflow: auto
+				-ms-overflow-style: none  // IE 10+
+				scrollbar-width: none  // Firefox
+				-webkit-overflow-scrolling: touch
+				&::-webkit-scrollbar
+					display: none
+				&:before,
+				&:after
+					content: ""
+					flex-shrink: 0
+					width: 28px
+					height: 1px
+				.dashboard__col
+					flex: 0 0 148px
+					width: 148px
+					+nl
+						margin: 0 10px 0 0
+		&_tablet
+			+t
+				display: block
+				margin: 0
+				.dashboard__col
+					width: 100%
+					margin: 0
+					+nl
+						margin-bottom: 18px
+		&_activity
+			+m
+				display: flex
+				margin: 0 -28px
+				overflow: auto
+				-ms-overflow-style: none  // IE 10+
+				scrollbar-width: none  // Firefox
+				-webkit-overflow-scrolling: touch
+				&::-webkit-scrollbar
+					display: none
+				&:before,
+				&:after
+					content: ""
+					flex-shrink: 0
+					width: 28px
+					height: 1px
+				.dashboard__col
+					flex: 0 0 190px
+					width: 190px
+					overflow: hidden
+					+nl
+						margin: 0 10px 0 0
+	&__col
+		margin: 0 15px
+		padding: 30px 20px 
+		border-radius: 12px
+		background: $white 
+		+t
+			margin: 0 9px
+		+m
+			margin: 0
+			padding: 24px 18px 
+		&_w33
+			flex: 0 0 calc(33.33% - 30px)
+			width: calc(33.33% - 30px)
+			+t
+				flex: 0 0 calc(33.33% - 18px)
+				width: calc(33.33% - 18px)
+			+m
+				width: 100% 
+		&_w50
+			flex: 0 0 calc(50% - 30px)
+			width: calc(50% - 30px)
+			+t
+				flex: 0 0 calc(50% - 18px)
+				width: calc(50% - 18px)
+			+m
+				width: 100% 
+		&_w100
+			flex: 0 0 calc(100% - 30px)
+			width: calc(100% - 30px)
+			+t
+				flex: 0 0 calc(100% - 18px)
+				width: calc(100% - 18px)
+			+m
+				width: 100% 
+		+nl
+			+m
+				margin-bottom: 18px
+	&__top
+		display: flex
+		align-items: center
+		margin-bottom: 15px
+	&__icon
+		display: flex
+		justify-content: center
+		align-items: center
+		width: 48px
+		height: 48px
+		margin-right: auto
+		border-radius: 12px
+		font-size: 0
+		.icon
+			font-size: 18px
+	&__col > &__title
+		margin-bottom: 40px
+		+m
+			margin-bottom: 24px
+	&__counter
+		+h1
+	&__description
+		margin-top: 10px
+		+display
+		color: $gray
+	&__head
+		display: flex
+		align-items: center
+		margin-bottom: 30px
+		+m
+			margin-bottom: 24px
+	&__title
+		margin-right: auto
+		+m
+			font-size: 14px
+	&__time
+		display: flex
+		align-items: center
+	&__time &__variant
+		padding: 4px 8px 3px
+		border: 2px solid transparent
+		border-radius: 4px 
+		+display
+		color: $gray 
+		transition: all .2s
+		&:hover
+			color: $black 
+		&.active
+			border-color: $border
+			color: $black 
+		+nl
+			margin-right: 10px 
+	&__head &__btn
+		margin-left: 20px
+	&__chart
+		&_sessions-overview
+			height: 220px
+			margin: 0 0 -10px -10px
+			+m
+				margin: -40px 0 -20px -5px
+		&_new-users,
+		&_bounce-rate,
+		&_returning-customers-area
+			max-width: 185px
+			height: 50px
+			margin-left: auto
+		&_page-views
+			height: 220px
+			margin: -10px -10px 0 -35px
+			+m
+				margin: -25px -20px -20px -10px 
+		&_trafic-channel
+			height: 250px
+			margin: -15px 0 35px -20px
+			+m
+				height: 220px
+				margin: 0 0 10px -10px 
+		+m
+			.apexcharts-svg
+				overflow: visible !important
+			text
+				font-size: 10px
+	&__line
+		display: flex
+		align-items: flex-end
+	&__line &__counter
+		margin-right: 20px
+		+m
+			margin-right: 10px
+			font-size: 24px
+	&__number
+		margin-bottom: 10px
+		font-size: 72px
+		line-height: 1.2
+		font-weight: 700
+		+t
+			font-size: 64px
+		+m
+			margin: 0 10px 0 0 
+			font-size: 30px
+	&__stat
+		margin-top: -20px
+		margin-bottom: 30px
+		+m
+			display: flex
+			align-items: flex-end
+			margin-top: -10px
+			margin-bottom: 24px
+	&__users
+		+display
+		color: $gray
+		+m
+			position: relative
+			top: -3px
+	&__scale
+		display: flex
+		margin-bottom: 30px
+		border-radius: 10px
+		overflow: hidden 
+		+m
+			margin-bottom: 18px
+	&__box
+		display: flex
+		justify-content: center
+		align-items: center
+		height: 30px
+		+label
+		color: $white
+	&__legends
+		display: flex
+		flex-wrap: wrap
+		margin: -10px 0 0 -30px
+		+t
+			margin-left: -20px
+		+m
+			margin: -5px -5px 0 -10px 
+	&__legend
+		display: flex
+		align-items: center
+		margin: 10px 0 0 30px
+		+label
+		+t
+			margin-left: 20px
+		+m
+			margin: 5px 0 0 10px 
+	&__bg
+		position: relative
+		top: -1px
+		flex-shrink: 0
+		width: 10px
+		height: 10px
+		margin-right: 5px
+		border-radius: 50% 
+		+m
+			width: 8px
+			height: 8px
+			margin-right: 4px
+	&__flex
+		display: flex
+		align-items: center
+		+m
+			display: block
+		+nl
+			margin-bottom: 30px
+			+m
+				margin-bottom: 24px
+	&__add
+		display: inline-flex
+		align-items: center
+		margin-left: 30px
+		+label
+		color: $gray
+		transition: color .2s 
+		+m
+			margin: 16px 0 0 
+		.icon
+			margin-right: 6px
+			font-size: 9px
+			fill: $gray
+			transition: fill .2s
+		&:hover
+			color: $blue
+			.icon
+				fill: $blue
+	&__activity
+		display: flex
+		align-items: center
+		+t
+			flex-direction: column-reverse
+			text-align: center
+	&__activity &__title
+		max-width: 80px
+		margin-bottom: 20px
+		+t
+			max-width: 100%
+			margin-bottom: 16px 
+	&__activity &__chart
+		position: relative
+		flex-shrink: 0 
+		width: 100px
+		margin: -25px -5px -25px auto
+		+t
+			margin: -20px auto 0
+	&__activity .select
+		display: inline-block
+		min-width: 88px
+	&__activity &__percent
+		position: absolute
+		top: 50%
+		left: 50%
+		transform: translate(-50%,-50%)
+		font-size: 16px
+		line-height: 1
+		font-weight: 700
+	&__location
+		display: flex
+		+t
+			display: block
+		.statistics__line
+			background: rgba($gray, .2) 
+	&__cell
+		&:first-child
+			flex-grow: 1
+			padding-right: 30px
+			+t
+				margin-bottom: 32px
+				padding: 0
+			+m
+				margin-bottom: 24px
+		&:nth-child(2)
+			flex-shrink: 0
+			width: 320px
+			+t
+				width: 100%   
+	&__location &__title
+		margin-bottom: 40px
+		+m
+			margin-bottom: 18px
+	&__title + .statistics
+		margin-top: -20px
+		+m
+			margin-top: 0
+	&__group
+		display: flex
+		margin-bottom: 25px
+		padding-right: 40px
+		+t
+			padding: 0
+		+m
+			flex-wrap: wrap
+			margin: -30px -9px 0 
+	&__item
+		+m
+			flex: 0 0 calc(50% - 18px)
+			width: calc(50% - 18px)
+			margin: 30px 8px 0 
+		+nl
+			margin-right: auto
+			padding-right: 20px
+			+m
+				margin-right: 8px
+				padding: 0
+	&__category
+		margin-bottom: 10px
+		+display
+		color: $gray
+		+m
+			margin-bottom: 6px
+	&__item &__counter
+		margin-bottom: 10px
+		+m
+			margin-bottom: 6px
+			font-size: 22px
+
++dark
+	.dashboard
+		&__col
+			background: $dark
+		&__icon
+			.icon
+				fill: $white
+		&__description
+			color: $gray-dark
+		&__variant
+			color: $gray-dark
+			&:hover
+				color: $white 
+			&.active
+				border-color: $border-dark
+				color: $white
+		&__chart
+			text
+				fill: $gray-dark 
+			line
+				opacity: 0
+		&__add
+			color: $gray-dark
+			.icon
+				fill: $gray-dark
+			&:hover
+				color: $white 
+				.icon
+					fill: $white
+		&__location .statistics__line
+			background: $border-dark 
+		&__category
+			color: $gray-dark
+		

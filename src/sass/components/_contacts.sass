@@ -1,0 +1,92 @@
+.contacts
+	&__list
+		display: flex
+		flex-wrap: wrap
+		margin: -30px -15px 0 
+		+d
+			margin: -18px -9px 0 
+		+m
+			margin: -10px -5px 0 
+	&__item
+		flex: 0 0 calc(33.333% - 30px)
+		width: calc(33.333% - 30px)
+		margin: 30px 15px 0
+		padding: 20px
+		border-radius: 12px
+		background: $white 
+		text-align: center 
+		+x
+			flex: 0 0 calc(25% - 30px)
+			width: calc(25% - 30px)
+		+d
+			flex: 0 0 calc(33.333% - 18px)
+			width: calc(33.333% - 18px)
+			margin: 18px 9px 0
+			padding: 20px 12px 
+		+m
+			flex: 0 0 calc(50% - 10px)
+			width: calc(50% - 10px)
+			margin: 10px 5px 0
+	&__head
+		display: flex
+		justify-content: center
+		align-items: center
+		margin-bottom: 20px 
+	&__favorite
+		width: 18px
+		height: 18px
+		font-size: 0
+		.icon
+			font-size: 18px
+			fill: $gray
+			transition: fill .2s
+			+m
+				font-size: 16px
+		&:hover .icon
+			fill: $blue
+	&__ava
+		flex-shrink: 0 
+		width: 58px
+		height: 58px
+		margin: 0 30px
+		+t
+			margin: 0 18px 
+		+m
+			width: 48px
+			height: 48px
+			margin: 0 12px 
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 18px   
+	.dropdown 
+		text-align: left
+	.dropdown__head
+		width: 18px
+		height: 18px
+		.icon
+			font-size: 18px
+			+m
+				font-size: 16px
+	&__user
+		margin-bottom: 2px
+		+h4
+	&__position
+		margin-bottom: 20px
+		+body-small
+		color: $gray
+		+m
+			margin-bottom: 12px 
+
++dark
+	.contacts
+		&__item
+			background: $dark
+		&__favorite
+			.icon
+				fill: $gray-dark
+			&:hover .icon
+				fill: $white
+		&__position
+			color: $gray-dark 
+		

@@ -1,0 +1,120 @@
+---
+title: File manager
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('', '', '', 'active')
+		+notifications
+		+profile
+		.page__content
+			.page__center
+				+header
+				.nav.js-nav
+					.nav__head.js-nav-head File Manager
+					.nav__body.js-nav-body
+						a.nav__link(href="activity.html") Activity
+						a.nav__link(href="folder-content.html") Folder Content
+						a.nav__link(href="file-upload.html") File Upload
+						a.nav__link(href="boards.html") Boards
+				.page__bg.bg.js-bg
+				.library
+					.library__head
+						.library__title.h3 Main Library 
+						.library__field.field
+							.field__wrap
+								select.field__select.select
+									option Name
+									option This Week
+									option Today
+						button.library__btn.btn.btn_blue.btn_small Add Folder
+						+dropdown
+					.library__table
+						mixin row(src, text, info, size)
+							.library__row
+								.library__file
+									.library__folder
+										img(src=src alt="")
+									.library__text=text
+								.library__info=info 
+								.library__size=size
+								.library__actions
+									button.library__action
+										+i('link')
+									button.library__action
+										+i('download')
+									+dropdown
+						+row('img/folder.svg', 'Weekly Reports', 'Only You', '318 MB')
+						+row('img/folder-profile.svg', 'Resources', 'Shared Folder', '112 MB')
+						+row('img/folder-profile.svg', 'Client Assets', 'Shared Folder', '318 MB')
+						+row('img/folder.svg', 'Project Overview', 'Only You', '0 MB')
+						+row('img/folder-profile.svg', 'Contracts', 'Shared Folder', '216 MB')
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.widgets__item.widgets__item_empty
+					.widgets__title.h2 Recent Files
+					.files
+						a.files__item(href="#")
+							.files__icon
+								img(src="img/file-presentation.svg" alt="")
+							.files__details
+								.files__name Customer_Presentation
+								.files__size 12mb Slide file
+						a.files__item(href="#")
+							.files__icon
+								img(src="img/file-sketch.svg" alt="")
+							.files__details
+								.files__name Landing_Page_Final
+								.files__size 386mb Sketch file
+						a.files__item(href="#")
+							.files__icon
+								img(src="img/file-word.svg" alt="")
+							.files__details
+								.files__name Feedback_03
+								.files__size 6mb Text file
+						a.files__item(href="#")
+							.files__icon
+								img(src="img/file-xl.svg" alt="")
+							.files__details
+								.files__name Feedback_03
+								.files__size 6mb
+				.widgets__item
+					.widgets__title.h2 Team Members
+					.users
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-3.png" alt="")
+							.users__man Cammy Hedling
+						a.users__item(href="#")
+							.users__ava
+								img(src="img/ava-4.png" alt="")
+							.users__man Gunther Ackner
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-5.png" alt="")
+							.users__man Margie Jutten
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-6.png" alt="")
+							.users__man Hubert Franck
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-7.png" alt="")
+							.users__man Meysam Nassour
+						a.users__item.online(href="#")
+							.users__ava
+								img(src="img/ava-8.png" alt="")
+							.users__man Tommy Dawson
+
+
+
+
+
+
+
+
+
+
+

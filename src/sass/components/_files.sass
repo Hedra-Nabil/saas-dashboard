@@ -1,0 +1,179 @@
+.files
+	&__item
+		display: flex
+		align-items: center
+		max-width: 345px
+		padding: 15px 
+		border-radius: 12px
+		background: $white
+		color: $black  
+		+m
+			padding: 8px  
+		+nl
+			margin-bottom: 10px
+	&__list
+		display: flex
+		flex-wrap: wrap
+		margin: -20px 0 0 -20px
+	&__list &__item
+		margin: 20px 0 0 20px
+		border: 2px solid $border
+		transition: all .2s
+		+m
+			border: none
+			background: none   
+		&:hover
+			border-color: $blue 
+	&__icon
+		flex-shrink: 0
+		width: 30px
+		img
+			width: 100%
+	& > &__item &__icon
+		+m
+			width: 22px
+	&__details
+		flex-grow: 1
+		padding-left: 15px 
+		+m
+			padding-left: 8px
+	&__list &__details
+		padding-right: 0
+	&__name
+		+display
+	& > &__item &__name
+		+m
+			font-weight: 400
+			color: $gray 
+	&__size
+		+body-small
+		color: $gray 
+	& > &__item &__size
+		+m
+			display: none
+	&__actions
+		display: flex
+		align-items: center
+		flex-shrink: 0 
+		margin-left: 10px
+	&__action
+		width: 28px
+		height: 28px
+		border-radius: 9px
+		background: $border
+		font-size: 0
+		.icon
+			font-size: 12px
+			fill: $gray
+			transition: fill .2s 
+			+m
+				font-size: 16px
+		&:hover
+			.icon
+				fill: $blue
+		+nl
+			margin-right: 10px
+	.dropdown__head
+		background: $border
+		border-radius: 9px  
+		.icon
+			font-size: 12px
+			+m
+				font-size: 16px
+	&__group
+		display: flex
+		flex-wrap: wrap
+		margin: -20px -10px 0
+		+m
+			margin: -10px -5px 0 
+	&__group &__item
+		flex: 0 0 calc(25% - 20px)
+		width: calc(25% - 20px)
+		margin: 20px 10px 0
+		border: 2px solid $border
+		transition: border-color .2s 
+		+x
+			flex: 0 0 calc(50% - 20px)
+			width: calc(50% - 20px)
+		+m
+			flex: 0 0 calc(50% - 10px)
+			width: calc(50% - 10px)
+			margin: 10px 5px 0 
+			border: none
+			background: $white
+		&_add
+			border-style: dashed 
+			font-size: 12px
+			color: $gray 
+		&:hover
+			border-color: $blue 
+	&__group_5 &__item
+		flex: 0 0 calc(20% - 20px)
+		width: calc(20% - 20px)
+		border-color: transparent
+		+x
+			flex: 0 0 calc(33.333% - 20px)
+			width: calc(33.333% - 20px)
+	&__group &__details
+		flex: 0 0 calc(100% - 30px)
+		width: calc(100% - 30px)
+	&__group &__name
+		+text-overflow
+	&__group_cell &__item
+		display: block
+		padding: 40px 30px 30px 
+		text-align: center
+		+m
+			padding: 30px 12px 
+	&__group_cell &__icon
+		display: inline-block
+		margin-bottom: 30px
+		+m
+			margin-bottom: 20px
+	&__group_cell &__name
+		font-weight: 700 
+	&__plus
+		display: flex
+		justify-content: center
+		align-items: center
+		width: 60px
+		height: 60px
+		margin: -10px auto 20px
+		background: rgba($blue, .2)  
+		border-radius: 12px 
+		font-size: 0
+		+m
+			width: 40px
+			height: 40px
+			margin-top: 0
+		.icon
+			font-size: 14px
+			fill: $blue
+
++dark
+	.files
+		&__item
+			background: $dark
+		&__item_add
+			color: $gray-dark 
+		&__name
+			color: $white
+		& > .files__item .files__name
+			color: $white 
+		&__size
+			color: $gray-dark
+		&__action,
+		.dropdown__head
+			background: $border-dark
+			.icon
+				fill: $gray-dark
+			&:hover .icon
+				fill: $white
+		&__list .files__item,
+		&__group .files__item
+			border-color: $border-dark 
+			&:hover
+				border-color: $blue
+		&__group_5 .files__item
+			border-color: transparent
+			 

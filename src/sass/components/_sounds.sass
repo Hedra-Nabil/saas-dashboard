@@ -1,0 +1,51 @@
+.sounds
+	&__item
+		display: flex
+		align-items: center
+		max-width: 245px
+		padding: 10px
+		background: $white
+		border-radius: 12px   
+	&__play
+		display: flex
+		justify-content: center
+		align-items: center
+		flex-shrink: 0
+		width: 38px
+		height: 38px
+		margin-right: 5px
+		border-radius: 12px 
+		background: rgba(#FCE489, .2) 
+		transition: background .2s 
+		&:before
+			content: ""
+			+arr(11,14,$yellow,r) 
+		&:hover
+			background: rgba(#FCE489, .4) 
+	&__line
+		position: relative
+		flex-grow: 1
+		height: 4px
+		border-radius: 2px
+		background: rgba($black, .4)
+	&__progress
+		position: absolute
+		top: 0
+		left: 0
+		bottom: 0
+		background: $black 
+	&__time
+		flex-shrink: 0 
+		margin-left: 5px  
+		+body-small
+		color: $gray 
+
++dark
+	.sounds
+		&__item
+			background: $dark
+		&__line
+			background: $black
+		&__time
+			color: $gray-dark 
+

@@ -1,0 +1,234 @@
+mixin i(name)
+	svg.icon(class='icon-' + name)
+		use(xlink:href='img/sprite.svg#icon-' + name)
+
+mixin sidebar(classLink1, classLink2, classLink3, classLink4, classLink5, classLink6)
+	.sidebar
+		a.sidebar__logo(href="index.html")
+			img(src="img/logo.svg" alt="")
+		.sidebar__menu
+			a.sidebar__link(href="index.html" class=classLink1)
+				+i('dashboard')
+			a.sidebar__link(href="group-chat.html" class=classLink2)
+				+i('chat')
+			a.sidebar__link(href="calendar.html" class=classLink3)
+				+i('calendar')
+			a.sidebar__link(href="activity.html" class=classLink4)
+				+i('activity')
+			a.sidebar__link(href="contacts.html" class=classLink5)
+				+i('profile')
+			a.sidebar__link(href="settings.html" class=classLink6)
+				+i('settings')
+		label.switch.js-switch-theme
+			input.switch__input(type="checkbox")
+			span.switch__in
+				span.switch__icon
+					+i('moon')
+					+i('sun')
+		a.sidebar__logout(href="#")
+			+i('logout')
+
+mixin header(man)
+	.header
+		.header__wrap
+			button.header__toggle
+				+i('search')
+			label.switch.js-switch-theme
+				input.switch__input(type="checkbox")
+				span.switch__in
+					span.switch__icon
+						+i('moon')
+						+i('sun')
+		a.header__logo(href="index.html")
+			img(src="img/logo.svg" alt="")
+		form.header__search
+			input.header__input(type="text" placeholder="Search for a stats…")
+			button.header__open
+				+i('search')
+		.header__control
+			a.header__user(href="#")
+				if man
+				else
+					.header__man Devin Wong
+				.header__ava
+					img(src="img/ava.jpg" alt="")
+			a.header__notifications(href="#")
+				+i('bell')
+			button.header__more
+				+i('dots')
+
+mixin dropdown
+	.dropdown.js-dropdown
+		button.dropdown__head.js-dropdown-head
+			+i('dots')
+		.dropdown__body.js-dropdown-body
+			a.dropdown__link(href="#") Share
+			a.dropdown__link(href="#") Archive
+			a.dropdown__link.color-red(href="#") Delete
+
+mixin notifications
+	.notifications
+		.notifications__wrapper
+			button.notifications__close
+				+i('close')
+			.notifications__title.h2 Notifications
+			.notifications__list
+				.notifications__item.new
+					.notifications__ava
+						img(src="img/ava-1.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Gunther Ackner
+							.notifications__time 4min
+						.notifications__text replied to your comment on Landin_Page.Sketch
+					.notifications__icon
+						+i('file')
+				.notifications__item.new
+					.notifications__ava
+						img(src="img/ava-2.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Marriet Miles
+							.notifications__time 23min
+						.notifications__text invited you to a new channel named Analytics
+						.notifications__btns
+							button.notifications__btn.btn.btn_green.btn_small
+								+i('check')
+								span.btn__text Accept
+							button.notifications__btn.btn.btn_opacity.btn_small
+								+i('close')
+								span.btn__text Ignore 
+					.notifications__icon
+						+i('chat')
+				.notifications__item.new
+					.notifications__ava
+						img(src="img/ava-3.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Meysam Nassour
+							.notifications__time 40min
+						.notifications__text assigned to you a new task
+					.notifications__icon
+						+i('calendar-check')
+				.notifications__item
+					.notifications__ava
+						img(src="img/ava-4.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Ralph Guerrero
+							.notifications__time 44min
+						.notifications__text deleted 20 files from Reports folder
+					.notifications__icon
+						+i('add-profile')
+				.notifications__item
+					.notifications__ava
+						img(src="img/ava-5.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Margie Jutten
+							.notifications__time 48min
+						.notifications__text invited you to a new channel named Reports
+						.notifications__btns
+							button.notifications__btn.btn.btn_green.btn_small
+								+i('check')
+								span.btn__text Accept
+							button.notifications__btn.btn.btn_opacity.btn_small
+								+i('close')
+								span.btn__text Ignore 
+					.notifications__icon
+						+i('trash')
+				.notifications__item
+					.notifications__ava
+						img(src="img/ava-6.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Billy Green
+							.notifications__time 50min
+						.notifications__text moved a task to pending
+					.notifications__icon
+						+i('arrows')
+				.notifications__item
+					.notifications__ava
+						img(src="img/ava-7.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Mina Fleming
+							.notifications__time 55min
+						.notifications__text shared a folder with you
+					.notifications__icon
+						+i('folder-profile')
+				.notifications__item
+					.notifications__ava
+						img(src="img/ava-8.png" alt="")
+					.notifications__details
+						.notifications__line
+							.notifications__user Tommy Dawson
+							.notifications__time 59min
+						.notifications__text uploaded a new file to Reports folder
+					.notifications__icon
+						+i('save')
+
+mixin profile
+	.profile
+		.profile__wrapper
+			button.profile__close
+				+i('close')
+			.details
+				.details__profile
+					.details__ava
+						img(src="img/ava.jpg" alt="")
+					.details__man Davin Wong
+					.details__position Head of Marketing
+					.details__control
+						button.details__btn.btn.btn_green
+							+i('email')
+							span.btn__text Message
+						button.details__favorite
+							+i('star-fill')
+						+dropdown
+				.details__list
+					.details__item
+						.details__icon
+							+i('place')
+						.details__box
+							.details__category Location
+							.details__text San Francisco, CA
+					.details__item
+						.details__icon
+							+i('clock')
+						.details__box
+							.details__category Local Time
+							.details__text 04:02 PM
+					.details__item
+						.details__icon
+							+i('email')
+						.details__box
+							.details__category Email
+							.details__text gunther.ackner@mail.com
+					.details__item
+						.details__icon
+							+i('mobile')
+						.details__box
+							.details__category Phone
+							.details__text +1 2345 67890
+				.details__wrap
+					.details__section
+						.details__title.h2 Channels
+						.details__group
+							a.details__link(href="#") # Announcements
+								.details__counter 1
+							a.details__link(href="#") # Sales
+							a.details__link(href="#") # Marketing
+								.details__counter 1
+					.details__section
+						.details__title.h2 File Storage Used
+						.details__size 23 GB
+						.details__parameters
+							.details__percent 43% Used 
+							.details__residue 13 GB Left
+						.details__line
+							.details__progress(style="width: 43%;")
+
+
+
+

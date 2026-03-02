@@ -1,0 +1,313 @@
+.settings
+	display: flex
+	padding-left: 165px
+	+w
+		padding-left: 100px
+	+m
+		padding: 112px 28px 120px
+	&__sidebar
+		flex-shrink: 0
+		width: 505px 
+		height: 100vh
+		padding: 45px 40px 
+		overflow: auto
+		+x
+			width: 430px
+			padding: 45px 32px 
+		+d
+			width: 380px
+		+t
+			position: fixed
+			top: 0
+			left: 0
+			right: 0
+			bottom: 0
+			z-index: 30
+			width: 100% 
+			background: $blue
+			visibility: hidden
+			opacity: 0
+			overflow: auto
+			transition: all .2s
+			&.visible
+				visibility: visible
+				opacity: 1
+		+m
+			padding: 32px 28px 
+	&__head
+		display: none
+		align-items: center
+		margin-bottom: 60px
+		padding: 0 20px 
+		+t
+			display: flex
+		+m
+			margin-bottom: 40px
+			padding: 0
+	&__stage
+		margin-right: auto
+		color: $white  
+		+m
+			font-size: 22px
+	&__close
+		margin-right: -10px
+		font-size: 0
+		+m
+			margin-right: -4px
+		.icon
+			font-size: 24px
+			fill: $white
+			+m
+				font-size: 16px
+	.header
+		display: block
+		margin-bottom: 60px
+		+d
+			margin-bottom: 40px
+	&__sidebar 
+		.header
+			+t
+				display: none
+		.header__search
+			width: 100% 
+	&__container .header
+		display: none
+		+t
+			display: flex
+	&__container
+		flex-grow: 1
+		height: 100vh
+		overflow: auto
+		padding: 54px 40px 54px 66px 
+		background: $white 
+		+x
+			padding: 40px
+		+t
+			background: none 
+			height: auto
+			overflow: visible
+		+m
+			padding: 0
+	&__link
+		display: flex 
+		align-items: center
+		padding: 20px 
+		background: $white
+		border-radius: 12px
+		+h3
+		color: $gray 
+		transition: all .2s
+		+d
+			padding: 10px 
+		+t
+			padding: 20px 
+			background: none
+			color: $white 
+		+m
+			padding: 0
+		&:hover,
+		&.active
+			background: $blue
+			color: $white 
+			+t
+				background: none 
+				color: $white 
+		+nl
+			margin-bottom: 20px
+	&__icon
+		display: flex
+		justify-content: center
+		align-items: center
+		flex-shrink: 0
+		width: 48px
+		height: 48px
+		margin-right: 15px
+		background: $border
+		border-radius: 12px  
+		font-size: 0
+		transition: background .2s 
+		+t
+			background: rgba($white, .2) 
+		.icon
+			font-size: 18px
+			fill: $gray 
+			transition: fill .2s
+			+t
+				fill: $white 
+	&__link:hover &__icon,
+	&__link.active &__icon
+		background: $white
+		+t
+		.icon
+			fill: $blue
+	&__arrow
+		flex-shrink: 0
+		margin-left: auto
+		padding-left: 15px
+		font-size: 0
+		.icon
+			font-size: 12px
+			fill: $gray
+			transition: fill .2s 
+			+t
+				fill: $white
+	&__link:hover &__arrow .icon,
+	&__link.active &__arrow .icon
+		fill: $white
+	&__title
+		margin-bottom: 60px
+		+m
+			margin-bottom: 28px
+			font-size: 16px
+			color: $gray 
+	&__profile
+		display: flex
+		align-items: center
+		margin-bottom: 60px
+		+m
+			position: relative
+			margin-bottom: 38px
+	&__ava
+		flex-shrink: 0
+		width: 128px
+		height: 128px
+		margin-right: 20px
+		+m
+			width: 108px
+			height: 108px
+			margin: 0 auto 
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 12px 
+			+m
+				border-radius: 36px 
+	&__category
+		margin-bottom: 28px
+		+h3
+		color: $gray
+	&__details &__category
+		+m
+			display: none
+	&__profile &__category
+		margin-bottom: 20px
+	&__control
+		display: flex
+		align-items: center
+	&__load
+		display: inline-block
+		position: relative
+		overflow: hidden
+		margin-right: 20px
+		+m
+			position: absolute
+			top: 50%
+			left: calc(50% - 118px) 
+			display: inline-flex
+			justify-content: center
+			align-items: center
+			transform: translateY(-50%)
+			width: 38px
+			height: 38px
+			margin: 0
+			border-radius: 12px 
+			background: $green 
+			font-size: 0
+		.icon
+			display: none
+			+m
+				display: inline-block
+				font-size: 16px
+				fill: $white
+	&__file
+		position: absolute
+		top: 0
+		left: 0
+		font-size: 140px
+		opacity: 0
+	&__load &__btn
+		+m
+			display: none
+	&__fieldset
+		margin-bottom: 64px
+		+m
+			margin-bottom: 32px
+	&__control &__btn
+		+d
+			min-width: 150px
+			padding: 0 24px 
+		+m
+			position: absolute
+			top: 50%
+			right: calc(50% - 118px) 
+			min-width: 38px
+			height: 38px
+			padding: 0
+			border-radius: 12px
+			transform: translateY(-50%)
+			font-size: 0
+			.icon
+				margin: 0
+	&__group
+		+nl
+			margin-bottom: 40px
+			padding-bottom: 40px
+			border-bottom: 1px solid $border 
+			+m
+				margin-bottom: 28px
+				padding-bottom: 28px
+	&__row
+		display: flex
+		margin: 0 -15px 
+		+m
+			display: block
+			margin: 0
+		+nl
+			margin-bottom: 28px
+	&__row &__field
+		flex: 0 0 calc(50% - 30px)
+		width: calc(50% - 30px)
+		margin: 0 15px
+		+m
+			width: 100%
+			margin: 0
+			+nl
+				margin-bottom: 28px
+	&__form &__btn
+		+m
+			min-width: 100%
+			height: 60px  
+
++dark
+	.settings
+		&__title
+			color: $gray-dark 
+		&__sidebar
+			+t
+				background: $black 
+		&__icon .icon
+			fill: $white
+		&__link
+			background: $dark
+			color: $gray-dark
+			+t
+				background: none 
+				color: $white 
+			&:hover
+				color: $white 
+			&.active
+				background: $blue
+				color: $white  
+				+m
+					background: none 
+		&__arrow .icon
+			fill: $gray-dark
+		&__container
+			background: $dark
+			+t
+				background: none 
+		&__category
+			color: $gray-dark 
+		&__group
+			border-color: $border-dark 
+

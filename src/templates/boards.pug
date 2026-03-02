@@ -1,0 +1,205 @@
+---
+title: Boards
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('', '', '', 'active')
+		+notifications
+		+profile
+		.page__content.page__content_full
+			.page__center
+				+header
+				.nav.js-nav
+					.nav__head.js-nav-head Boards
+					.nav__body.js-nav-body
+						a.nav__link(href="activity.html") Activity
+						a.nav__link(href="file-manager.html") File Manager
+						a.nav__link(href="folder-content.html") Folder Content
+						a.nav__link(href="file-upload.html") File Upload
+				.page__bg.bg.js-bg
+				.boards
+					.boards__row
+						.boards__col
+							.boards__head
+								.boards__title To do
+								+dropdown
+							.boards__bg.bg-red
+							.boards__list
+								.boards__item
+									.boards__info Team Meeting
+									.boards__text
+										p Today, December 08th 
+										p 09:00 - 09:30
+									.boards__line
+										.boards__users
+											.boards__user
+												img(src="img/ava-1.png" alt="")
+											.boards__user
+												img(src="img/ava-2.png" alt="")
+											.boards__user
+												img(src="img/ava-3.png" alt="")
+										.boards__control
+											.boards__files
+												+i('add')
+												| 03
+											.boards__status
+												+i('attention')
+												| Low
+								.boards__item
+									.boards__info Weekly Report
+									.boards__text
+										p Today, December 08th 
+										p 09:00 - 09:30
+									.boards__line
+										.boards__users
+											.boards__user
+												img(src="img/ava-1.png" alt="")
+											.boards__user
+												img(src="img/ava-2.png" alt="")
+											.boards__user
+												img(src="img/ava-3.png" alt="")
+										.boards__control
+											.boards__files
+												+i('add')
+												| 03
+											.boards__status
+												+i('attention')
+												| Low
+								.boards__item
+									.boards__info Client Meeting
+									.boards__text
+										p Today, December 08th 
+										p 09:00 - 09:30
+									.boards__line
+										.boards__users
+											.boards__user
+												img(src="img/ava-1.png" alt="")
+											.boards__user
+												img(src="img/ava-2.png" alt="")
+											.boards__user
+												img(src="img/ava-3.png" alt="")
+										.boards__control
+											.boards__files
+												+i('add')
+												| 03
+											.boards__status
+												+i('attention')
+												| Low
+						.boards__col
+							.boards__head
+								.boards__title In Progress
+								+dropdown
+							.boards__bg.bg-yellow
+							.boards__list
+								.boards__item
+									.boards__info Send Invoice
+									.boards__text
+										p Today, December 08th 
+										p 09:00 - 09:30
+									.boards__line
+										.boards__users
+											.boards__user
+												img(src="img/ava-1.png" alt="")
+											.boards__user
+												img(src="img/ava-2.png" alt="")
+											.boards__user
+												img(src="img/ava-3.png" alt="")
+										.boards__control
+											.boards__files
+												+i('add')
+												| 03
+											.boards__status
+												+i('attention')
+												| Low
+								.boards__task
+									a.boards__add(href="#")
+										.boards__plus
+											+i('plus')
+										.boards__text.h4 Add new task
+									.boards__form
+										.boards__box
+											.boards__field
+												input.boards__input(type="text" placeholder="Task Name")
+										.boards__box
+											.boards__label Due Date
+											.boards__field.field
+												.field__wrap
+													select.field__select.select.select_big
+														option December 09, 11:00 - 12:00am
+														option This Week
+														option Today
+													.field__icon
+														+i('calendar')
+										.boards__flex
+											.boards__box
+												.boards__label Priority
+												.boards__field.field
+													.field__wrap
+														select.field__select.select.select_big
+															option Low
+															option Week
+															option Today
+														.field__icon
+															+i('attention')
+											.boards__box
+												.boards__label assigned to
+												.boards__group
+													.boards__user
+														img(src="img/ava-2.png" alt="")
+													a.boards__plus
+														+i('plus')
+										.boards__upload
+											input.boards__load(type="file")
+											.boards__file
+												+i('save')
+												| Drop your files here or browse
+										.boards__btns
+											button.boards__btn.btn.btn_green.btn_small Save Task
+											button.boards__btn.btn.btn_blue.btn_small Cancel
+						.boards__col
+							.boards__head
+								.boards__title Done
+								+dropdown
+							.boards__bg.bg-green
+							.boards__list
+								.boards__item
+									.boards__info Send Report
+									.boards__text
+										p Today, December 08th 
+										p 09:00 - 09:30
+									.boards__line
+										.boards__users
+											.boards__user
+												img(src="img/ava-1.png" alt="")
+											.boards__user
+												img(src="img/ava-2.png" alt="")
+											.boards__user
+												img(src="img/ava-3.png" alt="")
+										.boards__control
+											.boards__files
+												+i('add')
+												| 03
+											.boards__status
+												+i('attention')
+												| Low
+								.boards__item
+									.boards__info Monthly Report
+									.boards__text
+										p Today, December 08th 
+										p 09:00 - 09:30
+									.boards__line
+										.boards__users
+											.boards__user
+												img(src="img/ava-1.png" alt="")
+											.boards__user
+												img(src="img/ava-2.png" alt="")
+											.boards__user
+												img(src="img/ava-3.png" alt="")
+										.boards__control
+											.boards__files
+												+i('add')
+												| 03
+											.boards__status
+												+i('attention')
+												| Low

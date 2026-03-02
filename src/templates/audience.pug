@@ -1,0 +1,196 @@
+---
+title: Audience
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('active')
+		.page__content
+			.page__center
+				+header
+				+notifications
+				+profile
+				.nav.js-nav
+					.nav__head.js-nav-head Audience
+					.nav__body.js-nav-body
+						a.nav__link(href="dashboard.html") Dashboard
+						a.nav__link(href="realtime.html") Realtime
+						a.nav__link(href="trafic-source.html") Trafic Source
+				.page__bg.bg.js-bg
+				.dashboard
+					.dashboard__row.dashboard__row_activity
+						.dashboard__col.dashboard__col_w33
+							.dashboard__activity
+								.dashboard__desc
+									h4.dashboard__title.h4 Returning Customers
+									.dashboard__field.field
+										.field__wrap
+											select.field__select.select
+												option 1 Month
+												option 1 Week
+								.dashboard__chart
+									div#chart-returning-customers
+									.dashboard__percent 51%
+						.dashboard__col.dashboard__col_w33
+							.dashboard__activity
+								.dashboard__desc
+									h4.dashboard__title.h4 New Customers
+									.dashboard__field.field
+										.field__wrap
+											select.field__select.select
+												option 1 Month
+												option 1 Week
+								.dashboard__chart
+									div#chart-new-customers
+									.dashboard__percent 39%
+						.dashboard__col.dashboard__col_w33
+							.dashboard__activity
+								.dashboard__desc
+									h4.dashboard__title.h4 Bounce Rate
+									.dashboard__field.field
+										.field__wrap
+											select.field__select.select
+												option 1 Month
+												option 1 Week
+								.dashboard__chart
+									div#chart-bounce-rate-cirlce
+									.dashboard__percent 73%
+					.dashboard__row
+						.dashboard__col.dashboard__col_w100
+							.dashboard__location
+								.dashboard__cell
+									h2.dashboard__title.h2 Top Locations
+									.dashboard__map
+										img(src="img/map.png" alt="")
+								.dashboard__cell
+									.statistics
+										.statistics__item
+											.statistics__head
+												.statistics__info United States
+												.statistics__percent 43%
+											.statistics__line
+												.statistics__progress.bg-blue(style="width: 43%;")
+										.statistics__item
+											.statistics__head
+												.statistics__info Russia
+												.statistics__percent 28%
+											.statistics__line
+												.statistics__progress.bg-red(style="width: 28%;")
+										.statistics__item
+											.statistics__head
+												.statistics__info Brasil
+												.statistics__percent 11%
+											.statistics__line
+												.statistics__progress.bg-yellow(style="width: 11%;")
+										.statistics__item
+											.statistics__head
+												.statistics__info Spain
+												.statistics__percent 9%
+											.statistics__line
+												.statistics__progress.bg-green(style="width: 9%;")
+										.statistics__item
+											.statistics__head
+												.statistics__info Australia
+												.statistics__percent 9%
+											.statistics__line
+												.statistics__progress.bg-black(style="width: 9%;")
+					.dashboard__row.dashboard__row_tablet
+						.dashboard__col.dashboard__col_w50
+							h4.dashboard__title.h4 Operating System
+							.statistics
+								.statistics__box
+									.statistics__company
+										.statistics__logo
+											img(src="img/logo-windows.png" alt="")
+										.statistics__text Windows
+									.statistics__view
+										.statistics__line
+											.statistics__progress.bg-green(style="width: 76%;")
+										.statistics__percent 76%
+								.statistics__box
+									.statistics__company
+										.statistics__logo
+											img(src="img/logo-apple.png" alt="")
+										.statistics__text Macintosh
+									.statistics__view
+										.statistics__line
+											.statistics__progress.bg-red(style="width: 24%;")
+										.statistics__percent 24%
+						.dashboard__col.dashboard__col_w50
+							h4.dashboard__title.h4 Top Browser
+							.statistics
+								.statistics__box
+									.statistics__company
+										.statistics__logo
+											img(src="img/logo-chrome.png" alt="")
+										.statistics__text Chrome
+									.statistics__view
+										.statistics__line
+											.statistics__progress.bg-blue(style="width: 76%;")
+										.statistics__percent 76%
+								.statistics__box
+									.statistics__company
+										.statistics__logo
+											img(src="img/logo-safari.png" alt="")
+										.statistics__text Safari
+									.statistics__view
+										.statistics__line
+											.statistics__progress.bg-yellow(style="width: 24%;")
+										.statistics__percent 24%
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.widgets__item
+					.widgets__title.h2 Screen Resolution
+					.statistics
+						.statistics__item
+							.statistics__head
+								.statistics__info 1920x1080
+								.statistics__percent 43%
+							.statistics__line
+								.statistics__progress(style="width: 43%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info 1440x900
+								.statistics__percent 38%
+							.statistics__line
+								.statistics__progress(style="width: 38%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info 2560x1440
+								.statistics__percent 11%
+							.statistics__line
+								.statistics__progress(style="width: 11%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info 1680x1050
+								.statistics__percent 9%
+							.statistics__line
+								.statistics__progress(style="width: 9%;")
+					a.widgets__all(href="#") See All
+						+i('arrow-right')
+				.widgets__item
+					.widgets__title.h2 User Age
+					.widgets__chart
+						div#chart-sessions-by-device
+					.widgets__legends
+						.widgets__legend
+							.widgets__icon.bg-white
+								+i('profile')
+							.widgets__desc
+								.widgets__text 25-40 Years
+								.widgets__percent 63%
+							.widgets__status.status.up 10%
+						.widgets__legend
+							.widgets__icon.bg-white-opacity
+								+i('profile')
+							.widgets__desc
+								.widgets__text Over 40 Years
+								.widgets__percent 37%
+							.widgets__status.status.down 13%
+
+
+
+
+

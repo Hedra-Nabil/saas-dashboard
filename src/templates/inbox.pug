@@ -1,0 +1,123 @@
+---
+title: Inbox
+---
+extends layouts/_layout
+block content
+	.page
+		+sidebar('', 'active')
+		+notifications
+		+profile
+		.inbox
+			.inbox__sidebar
+				.header
+					.header__top
+						.header__wrap
+							button.header__toggle
+								+i('search')
+							label.switch.js-switch-theme
+								input.switch__input(type="checkbox")
+								span.switch__in
+									span.switch__icon
+										+i('moon')
+										+i('sun')
+						a.header__logo(href="index.html")
+							img(src="img/logo.svg" alt="")
+						.nav.js-nav
+							.nav__head.js-nav-head Inbox
+							.nav__body.js-nav-body
+								a.nav__link(href="group-chat.html") Chat
+						.bg.js-bg
+						.header__control
+							a.header__user(href="#")
+								.header__ava
+									img(src="img/ava.jpg" alt="")
+							a.header__notifications(href="#")
+								+i('bell')
+							a.header__plus(href="#")
+								+i('plus')
+					form.header__search
+						input.header__input(type="text" placeholder="Search for a stats…")
+						button.header__open
+							+i('search')
+				.nav.js-nav
+					.nav__head.js-nav-head Inbox
+					.nav__body.js-nav-body
+						a.nav__link(href="group-chat.html") Chat
+				.bg.js-bg
+				.inbox__list
+					mixin item(classItem, src, user, info, text)
+						a.inbox__item(href="#" class=classItem)
+							.inbox__ava
+								img(src=src alt="")
+							.inbox__details
+								.inbox__line
+									.inbox__user=user
+									.inbox__add
+										+i('add')
+									.inbox__time 3:03pm
+								.inbox__info=info
+								.inbox__text=text
+					+item('active', 'img/ava-7.png', 'Billy Green', '5 Tips For Offshore Software Development', 'Today, many people rely on computers to do homework, work, and create or store useful information. Today, many people rely on computers to do homework, work, and create or store useful information')
+					+item('', 'img/ava-1.png', 'Isabelle Luna', 'Help Finding Information Online', 'They often claim that they do this to find leaks in the security of a network. The term cracker has never been associated ')
+					+item('', 'img/ava-3.png', 'Cammy Hedling', 'How To Excel In A Technical Job Interview', 'A cybercrime is known as illegal acts based on the internet and is one of the FBI’s top priorities. There are several ')
+					+item('', 'img/ava-4.png', 'Gunther Ackner', 'Dealing With Technical Support 10 Useful Tips', 'They would usually send a company a very threatening email stating that they will release some confidential information,')
+					+item('', 'img/ava-5.png', 'Edward Ford', 'The Basics Of Buying A Telescope', 'A script kiddie is someone who is like a cracker because they may have the intentions of doing harm, but they usually lack')
+			.message
+				.message__top
+					button.message__back
+						+i('arrow-prev')
+					.message__date Today, 3:03 PM
+					.message__actions
+						button.message__action
+							+i('share')
+						button.message__action
+							+i('trash')
+						+dropdown
+				.message__user
+					.message__ava
+						img(src="img/ava-big.png" alt="")
+					.message__details
+						.message__man Gunther Ackner
+						.message__mail gunther.ackner@mail.com
+				.message__title.h1 5 Tips For Offshore Software Development
+				.files
+					.files__list
+						a.files__item(href="#")
+							.files__icon
+								img(src="img/file-xl.svg" alt="")
+							.files__details
+								.files__name Analytics_report
+								.files__size 12mb
+						a.files__item(href="#")
+							.files__icon
+								img(src="img/file-presentation.svg" alt="")
+							.files__details
+								.files__name Presentation
+								.files__size 12mb
+				.message__text
+					p Hey Davin, 
+					p Today, many people rely on computers to do homework, work, and create or store useful information. Therefore, it is important for the information on the computer to be stored and kept properly. It is also extremely important for people on computers to protect their computer from data loss, misuse, and abuse. For example, it is crucial for businesses to keep information they have secure so that hackers can’t access the information. Home users also need to take means to make sure that their credit card numbers are secure when they are participating in online transactions.
+					p A computer security risk is any action that could cause lost of information, software, data, processing incompatibilities, or cause damage to computer hardware,  a lot of these are planned to do damage.
+					p Best, <br>Gunther.
+				.message__answer
+					.message__head
+						.message__user
+							.message__icon
+								+i('share')
+							.message__details
+								.message__man Gunther Ackner
+								.message__mail gunther.ackner@mail.com
+						.message__actions
+							button.message__action
+								+i('trash')
+							+dropdown
+					.message__text Cool! thanks for sharing. I’m interested in know more about it, I’ll reach you soon about it. Meanwhile feel free to contact me directly. 
+					.message__control
+						button.message__btn.btn.btn_green.btn_small
+							span.btn__text Send Message
+							+i('send')
+						button.message__add
+							+i('add')
+
+
+				

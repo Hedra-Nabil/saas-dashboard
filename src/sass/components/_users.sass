@@ -1,0 +1,58 @@
+.users
+	&__item
+		display: flex
+		align-items: center
+		+display
+		color: $white 
+		&.online
+			position: relative
+			padding-right: 30px
+			&:before
+				content: ""
+				position: absolute
+				top: 50%
+				right: 10px
+				width: 8px
+				height: 8px
+				transform: translateY(-50%)
+				border-radius: 50%
+				background: $green
+	&__item,
+	&__add   
+		+nl
+			margin-bottom: 30px
+			+m
+				margin-bottom: 18px
+	&__ava
+		flex-shrink: 0
+		width: 38px
+		height: 38px
+		margin-right: 10px
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 12px
+	&__add
+		display: flex
+		align-items: center
+		padding: 10px 
+		border-radius: 12px
+		background: rgba($black, .2)
+		+display
+		color: $white 
+		transition: background .2s
+		&:hover
+			background: rgba($black, .3)
+	&__plus
+		display: flex
+		justify-content: center
+		align-items: center
+		width: 30px
+		height: 30px
+		margin-right: 10px
+		border-radius: 10px
+		background: $white
+		font-size: 0
+		.icon
+			font-size: 12px
+			fill: $blue

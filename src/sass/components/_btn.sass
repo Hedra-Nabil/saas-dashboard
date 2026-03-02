@@ -1,0 +1,108 @@
+.btn
+	display: inline-block
+	min-width: 160px 
+	height: 58px
+	padding: 0 42px
+	border-radius: 12px
+	font-size: 14px
+	font-weight: 700  
+	color: $black 
+	transition: all .2s
+	&__plus,
+	&__text,
+	.icon
+		display: inline-block
+		vertical-align: middle
+	.icon
+		font-size: 18px
+	& > .icon
+		&:first-child
+			margin-right: 10px
+		&:last-child
+			margin-left: 10px 
+	&__plus
+		margin-right: 10px
+		padding: 9px 
+		border-radius: 10px
+		background: $gray
+		font-size: 0
+		.icon
+			font-size: 12px
+			fill: $white
+	&_blue
+		background: $blue
+		color: $white
+		&:hover
+			background: darken($blue, 8)
+	&_border
+		border: 2px solid $border
+		.icon
+			fill: $black
+		&:hover
+			border-color: transparent 
+			background: $border
+	&_yellow
+		background: $yellow
+		&:hover
+			background: darken($yellow, 8)
+	&_green
+		background: $green
+		color: $white
+		.icon
+			fill: $white
+		&:hover
+			background: darken($green, 8)
+	&_gray
+		background: $border
+		color: $gray 
+		& > .icon
+			fill: $gray
+		&:hover
+			background: darken($border, 10) 
+	&_opacity
+		background: rgba($black, .2)
+		color: $white
+		.icon
+			fill: $white
+		&:hover
+			background: rgba($black, .3)
+	&_wide
+		min-width: 100% 
+	&_small
+		min-width: auto
+		height: 30px
+		padding: 0 12px 1px
+		border-radius: 4px
+		font-weight: 500
+		.icon
+			font-size: 10px
+			&:first-child
+				margin-right: 7px
+			&:last-child
+				margin-left: 5px 
+	&[href]
+		display: inline-flex
+		justify-content: center
+		align-items: center
+
++dark
+	.btn
+		&__plus
+			background: $gray-dark
+			.icon
+				fill: $black
+		&_gray
+			background: $border-dark
+			color: $gray-dark
+			& > .icon
+				fill: $gray-dark
+			&:hover
+				background: darken($border-dark, 10) 
+		&_border
+			border-color: $border-dark
+			color: $white 
+			.icon
+				fill: $white
+			&:hover
+				border-color: transparent 
+				background: $border-dark

@@ -1,0 +1,83 @@
+.nav
+	position: relative
+	z-index: 12
+	display: inline-block
+	min-width: 207px
+	margin: -20px 0 20px -20px 
+	+h2
+	+m
+		margin: -10px 0 10px -15px 
+	&__head
+		position: relative
+		z-index: 2
+		display: flex
+		align-items: center
+		height: 70px
+		padding: 0 50px 0 20px
+		cursor: pointer
+		border-radius: 12px
+		transition: all .25s 
+		-webkit-tap-highlight-color: rgba(0,0,0,0)
+		+m
+			height: 60px
+			padding-left: 15px  
+		&:before
+			content: ""
+			position: absolute
+			top: 50%
+			right: 20px
+			transform: translateY(-50%)
+			width: 18px
+			height: 18px
+			background: url("data:image/svg+xml,%3Csvg width='10' height='18' viewBox='0 0 10 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4.99991 15.17L1.82991 12L0.419912 13.41L4.99991 18L9.58991 13.41L8.16991 12M4.99991 2.83L8.16991 6L9.57991 4.59L4.99991 0L0.409912 4.59L1.82991 6L4.99991 2.83Z' fill='%231E1F20'/%3E%3C/svg%3E%0A") no-repeat 50% 50% / 9px auto 
+		&:hover
+			color: $blue 
+	&__body
+		position: absolute
+		top: 0
+		left: 0
+		right: 0
+		padding: 80px 20px 20px
+		border-radius: 12px
+		background: $white
+		visibility: hidden
+		opacity: 0
+		transition: all .2s
+		+m
+			padding: 72px 15px 20px
+	&__link
+		display: block
+		color: $gray
+		transition: color .2s
+		&:hover
+			color: $blue 
+		+nl
+			margin-bottom: 30px
+			+m
+				margin-bottom: 20px
+	&.active &__head
+		background: $gray-light
+		&:before
+			background-image: url("data:image/svg+xml,%3Csvg width='10' height='18' viewBox='0 0 10 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4.99991 15.17L1.82991 12L0.419912 13.41L4.99991 18L9.58991 13.41L8.16991 12M4.99991 2.83L8.16991 6L9.57991 4.59L4.99991 0L0.409912 4.59L1.82991 6L4.99991 2.83Z' fill='%233E6BEC'/%3E%3C/svg%3E%0A")
+	&.active &__body
+		visibility: visible
+		opacity: 1
+
++dark
+	.nav
+		&__head
+			&:hover
+				color: $gray-dark 
+				+d
+					color: $white 
+			&:before
+				background-image: url("data:image/svg+xml,%3Csvg width='10' height='18' viewBox='0 0 10 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M4.99991 15.17L1.82991 12L0.419912 13.41L4.99991 18L9.58991 13.41L8.16991 12M4.99991 2.83L8.16991 6L9.57991 4.59L4.99991 0L0.409912 4.59L1.82991 6L4.99991 2.83Z' fill='%23ffffff'/%3E%3C/svg%3E%0A")
+		&__body
+			background: $dark
+		&__link
+			color: $gray-dark
+			&:hover
+				color: $white 
+		&.active .nav__head
+			background: rgba($black, .8)
+

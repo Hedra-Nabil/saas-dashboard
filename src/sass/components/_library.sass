@@ -1,0 +1,122 @@
+.library
+	padding: 30px 20px
+	border-radius: 12px  
+	background: $white 
+	+t
+		padding: 0
+		background: none 
+		border-radius: 0  
+	&__head
+		display: flex
+		align-items: center 
+		margin-bottom: 40px
+		+m
+			margin-bottom: 28px
+		.dropdown
+			+m
+				display: none
+	&__title
+		margin-right: auto
+	&__field
+		margin-right: 20px
+		+m
+			margin: 0
+	&__btn
+		margin-right: 20px
+		+m
+			display: none
+	.dropdown__head
+		width: 18px
+		height: 18px
+		.icon
+			font-size: 16px
+	&__row
+		display: flex
+		align-items: center
+		padding: 20px 30px 20px 15px
+		border-radius: 12px  
+		+display
+		transition: background .2s
+		+t
+			background: $white
+		+m
+			padding: 18px  
+		&:hover
+			background: $gray-light
+			+t
+				background: $white  
+		+nl
+			margin-bottom: 10px
+			+m
+				margin-bottom: 18px
+	&__file
+		display: flex
+		align-items: center
+		flex-grow: 1
+		padding-right: 20px
+		+m
+			padding-right: 16px
+	&__folder
+		flex-shrink: 0 
+		margin-right: 20px
+		+m
+			width: 28px
+			margin-right: 8px
+	&__info,
+	&__size
+		flex-shrink: 0
+		padding-right: 20px
+		color: $gray
+		+t
+			padding-right: 10px
+		+m
+			display: none
+	&__info
+		width: 165px
+		+t
+			width: 130px
+	&__size
+		width: 107px
+		+t
+			width: 90px
+	&__actions
+		display: flex
+		align-items: center
+	&__action
+		width: 18px
+		height: 18px
+		font-size: 0
+		transition: opacity .2s 
+		.icon-link
+			font-size: 9px
+			fill: $green
+		.icon-download
+			font-size: 17px
+			fill: $blue
+		&:hover
+			opacity: .8 
+		+nl
+			margin-right: 30px
+			+t
+				margin-right: 20px
+			+m
+				margin-right: 10px
+
++dark
+	.library
+		background: $dark
+		+t
+			background: none 
+		&__title
+			color: $gray-dark 
+		&__info,
+		&__size
+			color: $gray-dark
+		&__row
+			+t
+				background: $dark 
+			&:hover
+				background: $black 
+				+t
+					background: $dark 
+		

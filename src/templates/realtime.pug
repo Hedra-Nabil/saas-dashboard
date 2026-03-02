@@ -1,0 +1,125 @@
+---
+title: Realtime
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('active')
+		+notifications
+		+profile
+		.page__content
+			.page__center
+				+header
+				.nav.js-nav
+					.nav__head.js-nav-head Realtime
+					.nav__body.js-nav-body
+						a.nav__link(href="dashboard.html") Dashboard
+						a.nav__link(href="audience.html") Audience
+						a.nav__link(href="trafic-source.html") Trafic Source
+				.page__bg.bg.js-bg
+				.dashboard
+					.dashboard__row
+						.dashboard__col.dashboard__col_w50
+							h2.dashboard__title.h2 Right Now
+							.dashboard__stat
+								.dashboard__number 289
+								.dashboard__users Active Users
+							.dashboard__scale
+								.dashboard__box.bg-red(style="width: 43%;") 43%
+								.dashboard__box.bg-green(style="width: 57%;") 57%
+							.dashboard__legends
+								.dashboard__legend
+									.dashboard__bg.bg-red 
+									| New Visitor
+								.dashboard__legend
+									.dashboard__bg.bg-green
+									| Returning Visitor
+						.dashboard__col.dashboard__col_w50
+							h2.dashboard__title.h2 Top Locations
+							.dashboard__map
+								img(src="img/map.png" alt="")
+					.dashboard__row
+						.dashboard__col.dashboard__col_w100
+							.dashboard__head
+								h3.dashboard__title.h3 Page Views
+								.dashboard__time.mobile-hide
+									a.dashboard__variant.active(href="#") Per Minute
+									a.dashboard__variant(href="#") Per Second
+								.dashboard__field.field.mobile-show
+									.field__wrap
+										select.field__select.select
+											option Per Minute
+											option Per Second
+							.dashboard__flex
+								.dashboard__legends
+									.dashboard__legend
+										.dashboard__bg.bg-blue 
+										| Direct
+									.dashboard__legend
+										.dashboard__bg.bg-green
+										| Referral
+									.dashboard__legend
+										.dashboard__bg.bg-red
+										| Organic Search
+								a.dashboard__add(href="#")
+									+i('plus')
+									| Add Source
+							.dashboard__chart.dashboard__chart_page-views
+								div#chart-page-views
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.widgets__item
+					.widgets__title.h2 Sessions by Device
+					.widgets__chart
+						div#chart-sessions-by-device
+					.widgets__legends
+						.widgets__legend
+							.widgets__icon.bg-white
+								+i('desktop')
+							.widgets__desc
+								.widgets__text Desktop
+								.widgets__percent 63%
+							.widgets__status.status.up 10%
+						.widgets__legend
+							.widgets__icon.bg-white-opacity
+								+i('mobile')
+							.widgets__desc
+								.widgets__text Mobile
+								.widgets__percent 37%
+							.widgets__status.status.down 13%
+				.widgets__item
+					.widgets__title.h2 Referrals
+					.statistics
+						.statistics__item
+							.statistics__head
+								.statistics__info ui8.net
+								.statistics__percent 43%
+							.statistics__line
+								.statistics__progress(style="width: 43%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info dribbble.com
+								.statistics__percent 38%
+							.statistics__line
+								.statistics__progress(style="width: 38%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info behance.net
+								.statistics__percent 11%
+							.statistics__line
+								.statistics__progress(style="width: 11%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info pinterest.com
+								.statistics__percent 9%
+							.statistics__line
+								.statistics__progress(style="width: 9%;")
+					a.widgets__all(href="#") See All
+						+i('arrow-right')
+
+
+
+
+

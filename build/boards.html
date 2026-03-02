@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Boards</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="manifest" href="img/site.webmanifest">
+    <link rel="mask-icon" href="img/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="SaaS Dashboard - HTML">
+    <!--Twitter Card data-->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@ui8">
+    <meta name="twitter:title" content="SaaS Dashboard - HTML">
+    <meta name="twitter:description" content="Production-ready dashboard templates for your next SaaS project.">
+    <meta name="twitter:creator" content="@ui8">
+    <meta name="twitter:image" content="https://ui8-saas-dashboard.herokuapp.com/img/twitter-card.jpg">
+    <!--Open Graph data-->
+    <meta property="og:title" content="SaaS Dashboard - HTML">
+    <meta property="og:type" content="Article">
+    <meta property="og:url" content="https://ui8-saas-dashboard.herokuapp.com">
+    <meta property="og:image" content="https://ui8-saas-dashboard.herokuapp.com/img/fb-og-image.jpg">
+    <meta property="og:description" content="Production-ready dashboard templates for your next SaaS project.">
+    <meta property="og:site_name" content="SaaS Dashboard - HTML">
+    <meta property="fb:admins" content="132951670226590">
+    <link rel="stylesheet" media="all" href="css/app.css">
+    <script>var viewportmeta = document.querySelector('meta[name="viewport"]');
+if (viewportmeta) {
+  if (screen.width < 375) {
+    var newScale = screen.width / 375;
+    viewportmeta.content = 'width=375, minimum-scale=' + newScale + ', maximum-scale=1.0, user-scalable=no, initial-scale=' + newScale + '';
+  } else {
+    viewportmeta.content = 'width=device-width, maximum-scale=1.0, initial-scale=1.0';
+  }
+}</script>
+  </head>
+  <body>
+    <script>console.log(localStorage.getItem('darkMode'));
+if (localStorage.getItem('darkMode') === "on") {
+		document.body.classList.add("dark");
+		document.addEventListener("DOMContentLoaded", function() {
+		  document.querySelector('.js-switch-theme input').checked = true;
+		});
+}
+</script>
+    <div class="page js-page">
+      <div class="sidebar"><a class="sidebar__logo" href="index.html"><img src="img/logo.svg" alt="" /></a>
+        <div class="sidebar__menu"><a class="sidebar__link" href="index.html"><svg class="icon icon-dashboard">
+              <use xlink:href="img/sprite.svg#icon-dashboard"></use>
+            </svg></a><a class="sidebar__link" href="group-chat.html"><svg class="icon icon-chat">
+              <use xlink:href="img/sprite.svg#icon-chat"></use>
+            </svg></a><a class="sidebar__link" href="calendar.html"><svg class="icon icon-calendar">
+              <use xlink:href="img/sprite.svg#icon-calendar"></use>
+            </svg></a><a class="sidebar__link active" href="activity.html"><svg class="icon icon-activity">
+              <use xlink:href="img/sprite.svg#icon-activity"></use>
+            </svg></a><a class="sidebar__link" href="contacts.html"><svg class="icon icon-profile">
+              <use xlink:href="img/sprite.svg#icon-profile"></use>
+            </svg></a><a class="sidebar__link" href="settings.html"><svg class="icon icon-settings">
+              <use xlink:href="img/sprite.svg#icon-settings"></use>
+            </svg></a></div><label class="switch js-switch-theme"><input class="switch__input" type="checkbox" /><span class="switch__in"><span class="switch__icon"><svg class="icon icon-moon">
+                <use xlink:href="img/sprite.svg#icon-moon"></use>
+              </svg><svg class="icon icon-sun">
+                <use xlink:href="img/sprite.svg#icon-sun"></use>
+              </svg></span></span></label><a class="sidebar__logout" href="#"><svg class="icon icon-logout">
+            <use xlink:href="img/sprite.svg#icon-logout"></use>
+          </svg></a>
+      </div>
+      <div class="notifications">
+        <div class="notifications__wrapper"><button class="notifications__close"><svg class="icon icon-close">
+              <use xlink:href="img/sprite.svg#icon-close"></use>
+            </svg></button>
+          <div class="notifications__title h2">Notifications</div>
+          <div class="notifications__list">
+            <div class="notifications__item new">
+              <div class="notifications__ava"><img src="img/ava-1.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Gunther Ackner</div>
+                  <div class="notifications__time">4min</div>
+                </div>
+                <div class="notifications__text">replied to your comment on Landin_Page.Sketch</div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-file">
+                  <use xlink:href="img/sprite.svg#icon-file"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item new">
+              <div class="notifications__ava"><img src="img/ava-2.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Marriet Miles</div>
+                  <div class="notifications__time">23min</div>
+                </div>
+                <div class="notifications__text">invited you to a new channel named Analytics</div>
+                <div class="notifications__btns"><button class="notifications__btn btn btn_green btn_small"><svg class="icon icon-check">
+                      <use xlink:href="img/sprite.svg#icon-check"></use>
+                    </svg><span class="btn__text">Accept</span></button><button class="notifications__btn btn btn_opacity btn_small"><svg class="icon icon-close">
+                      <use xlink:href="img/sprite.svg#icon-close"></use>
+                    </svg><span class="btn__text">Ignore </span></button></div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-chat">
+                  <use xlink:href="img/sprite.svg#icon-chat"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item new">
+              <div class="notifications__ava"><img src="img/ava-3.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Meysam Nassour</div>
+                  <div class="notifications__time">40min</div>
+                </div>
+                <div class="notifications__text">assigned to you a new task</div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-calendar-check">
+                  <use xlink:href="img/sprite.svg#icon-calendar-check"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item">
+              <div class="notifications__ava"><img src="img/ava-4.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Ralph Guerrero</div>
+                  <div class="notifications__time">44min</div>
+                </div>
+                <div class="notifications__text">deleted 20 files from Reports folder</div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-add-profile">
+                  <use xlink:href="img/sprite.svg#icon-add-profile"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item">
+              <div class="notifications__ava"><img src="img/ava-5.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Margie Jutten</div>
+                  <div class="notifications__time">48min</div>
+                </div>
+                <div class="notifications__text">invited you to a new channel named Reports</div>
+                <div class="notifications__btns"><button class="notifications__btn btn btn_green btn_small"><svg class="icon icon-check">
+                      <use xlink:href="img/sprite.svg#icon-check"></use>
+                    </svg><span class="btn__text">Accept</span></button><button class="notifications__btn btn btn_opacity btn_small"><svg class="icon icon-close">
+                      <use xlink:href="img/sprite.svg#icon-close"></use>
+                    </svg><span class="btn__text">Ignore </span></button></div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-trash">
+                  <use xlink:href="img/sprite.svg#icon-trash"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item">
+              <div class="notifications__ava"><img src="img/ava-6.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Billy Green</div>
+                  <div class="notifications__time">50min</div>
+                </div>
+                <div class="notifications__text">moved a task to pending</div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-arrows">
+                  <use xlink:href="img/sprite.svg#icon-arrows"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item">
+              <div class="notifications__ava"><img src="img/ava-7.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Mina Fleming</div>
+                  <div class="notifications__time">55min</div>
+                </div>
+                <div class="notifications__text">shared a folder with you</div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-folder-profile">
+                  <use xlink:href="img/sprite.svg#icon-folder-profile"></use>
+                </svg></div>
+            </div>
+            <div class="notifications__item">
+              <div class="notifications__ava"><img src="img/ava-8.png" alt="" /></div>
+              <div class="notifications__details">
+                <div class="notifications__line">
+                  <div class="notifications__user">Tommy Dawson</div>
+                  <div class="notifications__time">59min</div>
+                </div>
+                <div class="notifications__text">uploaded a new file to Reports folder</div>
+              </div>
+              <div class="notifications__icon"><svg class="icon icon-save">
+                  <use xlink:href="img/sprite.svg#icon-save"></use>
+                </svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="profile">
+        <div class="profile__wrapper"><button class="profile__close"><svg class="icon icon-close">
+              <use xlink:href="img/sprite.svg#icon-close"></use>
+            </svg></button>
+          <div class="details">
+            <div class="details__profile">
+              <div class="details__ava"><img src="img/ava.jpg" alt="" /></div>
+              <div class="details__man">Davin Wong</div>
+              <div class="details__position">Head of Marketing</div>
+              <div class="details__control"><button class="details__btn btn btn_green"><svg class="icon icon-email">
+                    <use xlink:href="img/sprite.svg#icon-email"></use>
+                  </svg><span class="btn__text">Message</span></button><button class="details__favorite"><svg class="icon icon-star-fill">
+                    <use xlink:href="img/sprite.svg#icon-star-fill"></use>
+                  </svg></button>
+                <div class="dropdown js-dropdown"><button class="dropdown__head js-dropdown-head"><svg class="icon icon-dots">
+                      <use xlink:href="img/sprite.svg#icon-dots"></use>
+                    </svg></button>
+                  <div class="dropdown__body js-dropdown-body"><a class="dropdown__link" href="#">Share</a><a class="dropdown__link" href="#">Archive</a><a class="dropdown__link color-red" href="#">Delete</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="details__list">
+              <div class="details__item">
+                <div class="details__icon"><svg class="icon icon-place">
+                    <use xlink:href="img/sprite.svg#icon-place"></use>
+                  </svg></div>
+                <div class="details__box">
+                  <div class="details__category">Location</div>
+                  <div class="details__text">San Francisco, CA</div>
+                </div>
+              </div>
+              <div class="details__item">
+                <div class="details__icon"><svg class="icon icon-clock">
+                    <use xlink:href="img/sprite.svg#icon-clock"></use>
+                  </svg></div>
+                <div class="details__box">
+                  <div class="details__category">Local Time</div>
+                  <div class="details__text">04:02 PM</div>
+                </div>
+              </div>
+              <div class="details__item">
+                <div class="details__icon"><svg class="icon icon-email">
+                    <use xlink:href="img/sprite.svg#icon-email"></use>
+                  </svg></div>
+                <div class="details__box">
+                  <div class="details__category">Email</div>
+                  <div class="details__text">gunther.ackner@mail.com</div>
+                </div>
+              </div>
+              <div class="details__item">
+                <div class="details__icon"><svg class="icon icon-mobile">
+                    <use xlink:href="img/sprite.svg#icon-mobile"></use>
+                  </svg></div>
+                <div class="details__box">
+                  <div class="details__category">Phone</div>
+                  <div class="details__text">+1 2345 67890</div>
+                </div>
+              </div>
+            </div>
+            <div class="details__wrap">
+              <div class="details__section">
+                <div class="details__title h2">Channels</div>
+                <div class="details__group"><a class="details__link" href="#"># Announcements<div class="details__counter">1</div></a><a class="details__link" href="#"># Sales</a><a class="details__link" href="#"># Marketing<div class="details__counter">1</div></a></div>
+              </div>
+              <div class="details__section">
+                <div class="details__title h2">File Storage Used</div>
+                <div class="details__size">23 GB</div>
+                <div class="details__parameters">
+                  <div class="details__percent">43% Used </div>
+                  <div class="details__residue">13 GB Left</div>
+                </div>
+                <div class="details__line">
+                  <div class="details__progress" style="width: 43%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page__content page__content_full">
+        <div class="page__center">
+          <div class="header">
+            <div class="header__wrap"><button class="header__toggle"><svg class="icon icon-search">
+                  <use xlink:href="img/sprite.svg#icon-search"></use>
+                </svg></button><label class="switch js-switch-theme"><input class="switch__input" type="checkbox" /><span class="switch__in"><span class="switch__icon"><svg class="icon icon-moon">
+                      <use xlink:href="img/sprite.svg#icon-moon"></use>
+                    </svg><svg class="icon icon-sun">
+                      <use xlink:href="img/sprite.svg#icon-sun"></use>
+                    </svg></span></span></label></div><a class="header__logo" href="index.html"><img src="img/logo.svg" alt="" /></a>
+            <form class="header__search"><input class="header__input" type="text" placeholder="Search for a stats…" /><button class="header__open"><svg class="icon icon-search">
+                  <use xlink:href="img/sprite.svg#icon-search"></use>
+                </svg></button></form>
+            <div class="header__control"><a class="header__user" href="#">
+                <div class="header__man">Devin Wong</div>
+                <div class="header__ava"><img src="img/ava.jpg" alt="" /></div>
+              </a><a class="header__notifications" href="#"><svg class="icon icon-bell">
+                  <use xlink:href="img/sprite.svg#icon-bell"></use>
+                </svg></a><button class="header__more"><svg class="icon icon-dots">
+                  <use xlink:href="img/sprite.svg#icon-dots"></use>
+                </svg></button></div>
+          </div>
+          <div class="nav js-nav">
+            <div class="nav__head js-nav-head">Boards</div>
+            <div class="nav__body js-nav-body"><a class="nav__link" href="activity.html">Activity</a><a class="nav__link" href="file-manager.html">File Manager</a><a class="nav__link" href="folder-content.html">Folder Content</a><a class="nav__link" href="file-upload.html">File Upload</a></div>
+          </div>
+          <div class="page__bg bg js-bg"></div>
+          <div class="boards">
+            <div class="boards__row">
+              <div class="boards__col">
+                <div class="boards__head">
+                  <div class="boards__title">To do</div>
+                  <div class="dropdown js-dropdown"><button class="dropdown__head js-dropdown-head"><svg class="icon icon-dots">
+                        <use xlink:href="img/sprite.svg#icon-dots"></use>
+                      </svg></button>
+                    <div class="dropdown__body js-dropdown-body"><a class="dropdown__link" href="#">Share</a><a class="dropdown__link" href="#">Archive</a><a class="dropdown__link color-red" href="#">Delete</a></div>
+                  </div>
+                </div>
+                <div class="boards__bg bg-red"></div>
+                <div class="boards__list">
+                  <div class="boards__item">
+                    <div class="boards__info">Team Meeting</div>
+                    <div class="boards__text">
+                      <p>Today, December 08th </p>
+                      <p>09:00 - 09:30</p>
+                    </div>
+                    <div class="boards__line">
+                      <div class="boards__users">
+                        <div class="boards__user"><img src="img/ava-1.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-2.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-3.png" alt=""></div>
+                      </div>
+                      <div class="boards__control">
+                        <div class="boards__files"><svg class="icon icon-add">
+                            <use xlink:href="img/sprite.svg#icon-add"></use>
+                          </svg>03</div>
+                        <div class="boards__status"><svg class="icon icon-attention">
+                            <use xlink:href="img/sprite.svg#icon-attention"></use>
+                          </svg>Low</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="boards__item">
+                    <div class="boards__info">Weekly Report</div>
+                    <div class="boards__text">
+                      <p>Today, December 08th </p>
+                      <p>09:00 - 09:30</p>
+                    </div>
+                    <div class="boards__line">
+                      <div class="boards__users">
+                        <div class="boards__user"><img src="img/ava-1.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-2.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-3.png" alt=""></div>
+                      </div>
+                      <div class="boards__control">
+                        <div class="boards__files"><svg class="icon icon-add">
+                            <use xlink:href="img/sprite.svg#icon-add"></use>
+                          </svg>03</div>
+                        <div class="boards__status"><svg class="icon icon-attention">
+                            <use xlink:href="img/sprite.svg#icon-attention"></use>
+                          </svg>Low</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="boards__item">
+                    <div class="boards__info">Client Meeting</div>
+                    <div class="boards__text">
+                      <p>Today, December 08th </p>
+                      <p>09:00 - 09:30</p>
+                    </div>
+                    <div class="boards__line">
+                      <div class="boards__users">
+                        <div class="boards__user"><img src="img/ava-1.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-2.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-3.png" alt=""></div>
+                      </div>
+                      <div class="boards__control">
+                        <div class="boards__files"><svg class="icon icon-add">
+                            <use xlink:href="img/sprite.svg#icon-add"></use>
+                          </svg>03</div>
+                        <div class="boards__status"><svg class="icon icon-attention">
+                            <use xlink:href="img/sprite.svg#icon-attention"></use>
+                          </svg>Low</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="boards__col">
+                <div class="boards__head">
+                  <div class="boards__title">In Progress</div>
+                  <div class="dropdown js-dropdown"><button class="dropdown__head js-dropdown-head"><svg class="icon icon-dots">
+                        <use xlink:href="img/sprite.svg#icon-dots"></use>
+                      </svg></button>
+                    <div class="dropdown__body js-dropdown-body"><a class="dropdown__link" href="#">Share</a><a class="dropdown__link" href="#">Archive</a><a class="dropdown__link color-red" href="#">Delete</a></div>
+                  </div>
+                </div>
+                <div class="boards__bg bg-yellow"></div>
+                <div class="boards__list">
+                  <div class="boards__item">
+                    <div class="boards__info">Send Invoice</div>
+                    <div class="boards__text">
+                      <p>Today, December 08th </p>
+                      <p>09:00 - 09:30</p>
+                    </div>
+                    <div class="boards__line">
+                      <div class="boards__users">
+                        <div class="boards__user"><img src="img/ava-1.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-2.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-3.png" alt=""></div>
+                      </div>
+                      <div class="boards__control">
+                        <div class="boards__files"><svg class="icon icon-add">
+                            <use xlink:href="img/sprite.svg#icon-add"></use>
+                          </svg>03</div>
+                        <div class="boards__status"><svg class="icon icon-attention">
+                            <use xlink:href="img/sprite.svg#icon-attention"></use>
+                          </svg>Low</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="boards__task"><a class="boards__add" href="#">
+                      <div class="boards__plus"><svg class="icon icon-plus">
+                          <use xlink:href="img/sprite.svg#icon-plus"></use>
+                        </svg></div>
+                      <div class="boards__text h4">Add new task</div>
+                    </a>
+                    <div class="boards__form">
+                      <div class="boards__box">
+                        <div class="boards__field"><input class="boards__input" type="text" placeholder="Task Name"></div>
+                      </div>
+                      <div class="boards__box">
+                        <div class="boards__label">Due Date</div>
+                        <div class="boards__field field">
+                          <div class="field__wrap"><select class="field__select select select_big">
+                              <option>December 09, 11:00 - 12:00am</option>
+                              <option>This Week</option>
+                              <option>Today</option>
+                            </select>
+                            <div class="field__icon"><svg class="icon icon-calendar">
+                                <use xlink:href="img/sprite.svg#icon-calendar"></use>
+                              </svg></div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="boards__flex">
+                        <div class="boards__box">
+                          <div class="boards__label">Priority</div>
+                          <div class="boards__field field">
+                            <div class="field__wrap"><select class="field__select select select_big">
+                                <option>Low</option>
+                                <option>Week</option>
+                                <option>Today</option>
+                              </select>
+                              <div class="field__icon"><svg class="icon icon-attention">
+                                  <use xlink:href="img/sprite.svg#icon-attention"></use>
+                                </svg></div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="boards__box">
+                          <div class="boards__label">assigned to</div>
+                          <div class="boards__group">
+                            <div class="boards__user"><img src="img/ava-2.png" alt=""></div><a class="boards__plus"><svg class="icon icon-plus">
+                                <use xlink:href="img/sprite.svg#icon-plus"></use>
+                              </svg></a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="boards__upload"><input class="boards__load" type="file">
+                        <div class="boards__file"><svg class="icon icon-save">
+                            <use xlink:href="img/sprite.svg#icon-save"></use>
+                          </svg>Drop your files here or browse</div>
+                      </div>
+                      <div class="boards__btns"><button class="boards__btn btn btn_green btn_small">Save Task</button><button class="boards__btn btn btn_blue btn_small">Cancel</button></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="boards__col">
+                <div class="boards__head">
+                  <div class="boards__title">Done</div>
+                  <div class="dropdown js-dropdown"><button class="dropdown__head js-dropdown-head"><svg class="icon icon-dots">
+                        <use xlink:href="img/sprite.svg#icon-dots"></use>
+                      </svg></button>
+                    <div class="dropdown__body js-dropdown-body"><a class="dropdown__link" href="#">Share</a><a class="dropdown__link" href="#">Archive</a><a class="dropdown__link color-red" href="#">Delete</a></div>
+                  </div>
+                </div>
+                <div class="boards__bg bg-green"></div>
+                <div class="boards__list">
+                  <div class="boards__item">
+                    <div class="boards__info">Send Report</div>
+                    <div class="boards__text">
+                      <p>Today, December 08th </p>
+                      <p>09:00 - 09:30</p>
+                    </div>
+                    <div class="boards__line">
+                      <div class="boards__users">
+                        <div class="boards__user"><img src="img/ava-1.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-2.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-3.png" alt=""></div>
+                      </div>
+                      <div class="boards__control">
+                        <div class="boards__files"><svg class="icon icon-add">
+                            <use xlink:href="img/sprite.svg#icon-add"></use>
+                          </svg>03</div>
+                        <div class="boards__status"><svg class="icon icon-attention">
+                            <use xlink:href="img/sprite.svg#icon-attention"></use>
+                          </svg>Low</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="boards__item">
+                    <div class="boards__info">Monthly Report</div>
+                    <div class="boards__text">
+                      <p>Today, December 08th </p>
+                      <p>09:00 - 09:30</p>
+                    </div>
+                    <div class="boards__line">
+                      <div class="boards__users">
+                        <div class="boards__user"><img src="img/ava-1.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-2.png" alt=""></div>
+                        <div class="boards__user"><img src="img/ava-3.png" alt=""></div>
+                      </div>
+                      <div class="boards__control">
+                        <div class="boards__files"><svg class="icon icon-add">
+                            <use xlink:href="img/sprite.svg#icon-add"></use>
+                          </svg>03</div>
+                        <div class="boards__status"><svg class="icon icon-attention">
+                            <use xlink:href="img/sprite.svg#icon-attention"></use>
+                          </svg>Low</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><!-- scripts-->
+    <script src="js/lib/jquery.min.js"></script>
+    <script src="js/lib/svg4everybody.min.js"></script>
+    <script src="js/lib/apexcharts.min.js"></script>
+    <script src="js/lib/jquery.nice-select.min.js"></script>
+    <script src="js/lib/jquery-ui.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/charts.js"></script>
+  </body>
+</html>

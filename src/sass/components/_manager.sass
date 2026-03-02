@@ -1,0 +1,272 @@
+.manager
+	display: flex
+	padding-left: 165px
+	+w
+		padding-left: 100px
+	+m
+		display: block
+		padding: 112px 28px 120px
+	&__sidebar
+		flex-shrink: 0
+		width: 285px
+		height: 100vh
+		padding: 50px 40px 58px
+		overflow: auto 
+		background: $white
+		border-left: 1px solid $border
+		+w
+			padding: 50px 32px 
+		+d
+			width: 250px
+		+t
+			display: none 
+	.nav
+		min-width: calc(100% + 40px)
+		margin-bottom: 30px
+	&__category
+		position: relative
+		margin-bottom: 20px
+		+label
+		color: $gray
+	&__plus
+		position: absolute
+		top: 50%
+		right: -2px
+		padding: 5px 
+		transform: translateY(-50%)
+		font-size: 0
+		.icon
+			font-size: 12px
+			fill: $green
+			transition: transform .2s
+		&:hover .icon
+			transform: rotate(90deg)
+	&__menu
+		margin: 0 -10px
+	&__item
+		display: flex
+		align-items: center
+		padding: 10px
+		border-radius: 12px 
+		+display
+		color: $black
+		transition: background .2s  
+		&:hover,
+		&.active
+			background: $gray-light 
+		+nl
+			margin-bottom: 10px
+	&__folder
+		display: flex
+		justify-content: center
+		align-items: center
+		width: 28px
+		height: 28px
+		margin-right: 10px
+		img
+			width: 100%
+			max-height: 100%
+	&__container
+		max-width: 1200px
+		margin: 0 auto 
+		height: 100vh
+		overflow: auto
+		flex-grow: 1
+		padding: 40px 65px 
+		+x
+			padding: 40px 32px
+		+m
+			padding: 0
+			height: auto
+			overflow: visible
+	&__wrapper
+		padding: 30px 20px
+		background: $white
+		border-radius: 12px
+		+m
+			padding: 0
+			background: none 
+			border-radius: 0      
+	&__head
+		display: flex
+		align-items: center
+		margin-bottom: 40px
+		+m
+			margin-bottom: 28px
+	&__breadcrumbs
+		display: flex
+		flex-wrap: wrap
+		margin-right: auto
+		+h3
+		+m
+			margin: 0
+		li
+			+nl
+				margin-right: 14px
+	&__link
+		display: flex
+		align-items: center
+		color: $gray
+		transition: color .2s  
+		.icon
+			margin-left: 14px
+			font-size: 9px
+			fill: $gray
+		&:hover
+			color: $blue
+	&__control
+		display: flex
+		align-items: center
+		+m
+			display: none
+	&__field
+		margin-right: 20px
+	.dropdown__head
+		width: 18px
+		height: 18px
+		.icon
+			font-size: 16px
+	&__section
+		+nl
+			margin-bottom: 60px
+			+m
+				margin-bottom: 32px
+		&_upload
+			+m
+				display: flex
+				flex-direction: column
+	&__title
+		margin-bottom: 40px
+		+m
+			display: none
+	&__files
+		display: flex
+		flex-wrap: wrap
+		margin: -20px -10px 0
+		+m
+			margin: -10px -5px 0
+	&__box
+		flex: 0 0 calc(25% - 20px)
+		width: calc(25% - 20px)
+		margin: 20px 10px 0
+		padding: 40px 15px 20px 
+		border-radius: 12px
+		background: $gray-light 
+		text-align: center
+		+x
+			flex: 0 0 calc(33.333% - 20px)
+			width: calc(33.333% - 20px)
+		+m
+			flex: 0 0 calc(50% - 10px)
+			width: calc(50% - 10px)
+			margin: 10px 5px 0
+			padding: 30px 12px 18px  
+			background: $white 
+	&__box &__icon
+		width: 30px
+		margin: 0 auto 20px
+		+m
+			width: 45px
+			margin-bottom: 10px
+		img
+			width: 100% 
+			filter: grayscale(100%)
+	&__box &__info
+		font-weight: 700
+	&__status
+		margin-bottom: 10px
+		+body-small
+		color: $gray
+	&__statistics
+		display: flex
+		align-items: center
+	&__line
+		position: relative
+		flex-grow: 1
+		height: 5px
+		border-radius: 5px
+		background: rgba($blue, .2)
+	&__progress
+		position: absolute
+		top: 0
+		left: 0
+		bottom: 0
+		border-radius: 5px
+		background: $blue  
+	&__close
+		flex-shrink: 0
+		width: 12px
+		height: 12px
+		margin-left: 10px 
+		font-size: 0
+		.icon
+			font-size: 10px
+			fill: $black
+			transition: transform .2s
+		&:hover .icon
+			transform: rotate(90deg)  
+	&__upload
+		position: relative
+		margin-top: 40px
+		padding: 130px 50px 110px
+		overflow: hidden
+		border-radius: 12px
+		border: 2px dashed $green
+		text-align: center
+		+x
+			padding: 90px 40px 
+		+m
+			display: flex
+			justify-content: center
+			align-items: center
+			order: -1
+			margin: 0 0 28px
+			padding: 28px  
+	&__load
+		position: absolute
+		top: 0
+		left: 0
+		opacity: 0
+		font-size: 400px
+	&__upload &__icon
+		margin-bottom: 30px
+		font-size: 0
+		+m
+			margin: -2px 8px 0 0 
+		.icon
+			font-size: 80px
+			fill: $green
+			+m
+				font-size: 18px
+	&__upload &__text
+		+h2
+		+m
+			font-size: 14px
+
++dark
+	.manager
+		&__sidebar
+			background: $dark 
+			border-color: $border-dark
+		&__category,
+		&__status
+			color: $gray-dark
+		&__item
+			color: $white
+			&:hover,
+			&.active
+				background: $black
+		&__wrapper
+			background: $dark
+			+m
+				background: none 
+		&__link
+			color: $gray-dark
+			&:hover
+				color: $white 
+		&__box
+			background: $black
+			+m
+				background: $dark 
+		&__close .icon
+			fill: $white

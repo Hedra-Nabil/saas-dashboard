@@ -1,0 +1,60 @@
+body
+	min-width: 375px
+	background: $gray-light 
+	+f
+	font-size: 14px
+	line-height: (22/14) 
+	-webkit-font-smoothing: antialiased
+	-moz-osx-font-smoothing: grayscale
+	color: $black
+	&.dark
+		background: $black
+		color: $white   
+
+body,
+html
+	&.no-scroll
+		overflow: hidden
+
+button,
+input,
+textarea,
+select
+	+f
+
+img
+	max-width: 100%
+	vertical-align: middle
+
+.status
+	position: relative
+	padding-left: 14px
+	+label
+	&:before
+		content: ""
+		position: absolute
+		top: 50%
+		left: 0
+		transform: translateY(-50%)
+	&.up:before
+		+arr(10,5,$green,t)
+	&.down:before
+		+arr(10,5,$red,b)
+
+.bg
+	position: fixed
+	top: 0
+	left: 0
+	right: 0
+	bottom: 0
+	z-index: 10
+	background: transparent
+	visibility: hidden
+	transition: all .2s 
+	&.show
+		background: rgba($black, .6)
+		visibility: visible
+
++dark
+	.apexcharts-tooltip.apexcharts-theme-light
+		color: $black

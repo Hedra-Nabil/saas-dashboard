@@ -1,0 +1,149 @@
+.login
+	position: relative
+	display: flex
+	justify-content: center
+	align-items: center
+	min-height: 100vh
+	padding: 60px  
+	background: url('../img/bg-login.jpg') no-repeat 50% 50% / cover 
+	+w
+		padding: 40px 60px 
+	+t
+		padding: 40px
+	+m
+		min-height: calc(var(--vh, 1vh) * 100)
+		flex-direction: column
+		justify-content: flex-end
+		padding: 60px 0 0  
+	&:before
+		content: ""
+		+coverdiv
+		background: rgba($black, .4)  
+	&__row
+		position: relative
+		z-index: 2
+		display: flex
+		width: 100% 
+		max-width: 1110px
+		min-height: 680px
+		margin: 0 auto
+		border-radius: 32px
+		background: $white 
+		+w
+			max-width: 900px
+		+m
+			display: block
+			min-height: auto 
+			margin-top: 35px
+			border-radius: 32px 32px 0 0 
+	&__col
+		flex: 0 0 50%
+		width: 50% 
+		padding: 65px
+		+w
+			padding: 40px 50px
+		+t
+			padding: 40px 30px
+		+m
+			width: 100% 
+			padding: 38px 28px  
+		&:first-child
+			padding-right: 80px
+			+w
+				padding-right: 50px
+			+t
+				padding-right: 30px
+		&:nth-child(2)
+			display: flex
+			justify-content: center
+			align-items: center
+			background: $gray-light
+			border-radius: 32px
+			+m
+				display: none
+	&__logo
+		display: inline-block
+		margin-bottom: 62px
+		+w
+			margin-bottom: 50px
+		+m
+			margin: auto 0 
+	& > &__logo
+		display: none
+		+m
+			position: relative
+			z-index: 2
+			display: inline-block
+	&__logo &__pic
+		width: 87px
+		&_white
+			display: none
+	&__row &__logo
+		+m
+			display: none
+	&__welcome
+		margin-bottom: 10px
+	&__info
+		margin-bottom: 60px
+		+display
+		color: $gray 
+		+w
+			margin-bottom: 50px
+		+m
+			margin-bottom: 38px
+	&__fieldset
+		margin-bottom: 20px
+		+m
+			margin-bottom: 18px
+	&__field
+		+nl
+			margin-bottom: 30px
+			+m
+				margin-bottom: 18px
+	&__link
+		display: inline-block
+		margin-bottom: 22px
+		color: $gray
+		transition: color .25s
+		&:hover
+			color: $blue
+	&__btns &__btn
+		padding: 0 20px 
+		+nl
+			margin-bottom: 30px
+			+m
+				margin-bottom: 18px
+	&__wrap
+		max-width: 297px
+	&__icon
+		margin-bottom: 40px
+	&__title
+		margin-bottom: 40px
+		+t
+			font-size: 24px
+	&__text
+		color: $gray 
+
++dark
+	.login
+		&:before
+			background: rgba($black, .6)
+		&__row
+			background: $black
+		&__col
+			&:nth-child(2)
+				background: $dark 
+		&__logo .login__pic
+			&_black
+				display: none
+			&_white
+				display: inline-block
+		&__info,
+		&__text
+			color: $gray-dark
+		&__link
+			color: $gray-dark
+			&:hover
+				color: $white   
+
+

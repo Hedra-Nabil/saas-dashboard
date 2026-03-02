@@ -1,0 +1,164 @@
+---
+title: Dashboard
+---
+extends layouts/_layout
+block content
+	.page
+		+sidebar('active')
+		+notifications
+		+profile
+		.page__content
+			.page__center
+				+header
+				.nav.js-nav
+					.nav__head.js-nav-head Dashboard
+					.nav__body.js-nav-body
+						a.nav__link(href="realtime.html") Realtime
+						a.nav__link(href="audience.html") Audience
+						a.nav__link(href="trafic-source.html") Trafic Source
+				.page__bg.bg.js-bg
+				.dashboard
+					.dashboard__row.dashboard__row_statistics
+						.dashboard__col.dashboard__col_w33
+							.dashboard__top
+								.dashboard__icon.bg-green-opacity
+									+i('arrows')
+							.dashboard__counter 36.1K
+							.dashboard__description Total Sessions
+						.dashboard__col.dashboard__col_w33
+							.dashboard__top
+								.dashboard__icon.bg-blue-opacity
+									+i('profile')
+								.dashboard__status.status.up 10%
+							.dashboard__counter 2,642
+							.dashboard__description Total Visitors
+						.dashboard__col.dashboard__col_w33
+							.dashboard__top
+								.dashboard__icon.bg-red-opacity
+									+i('clock')
+								.dashboard__status.status.down 3%
+							.dashboard__counter 3.21
+							.dashboard__description Avg Time Spend
+					.dashboard__row
+						.dashboard__col.dashboard__col_w100
+							.dashboard__head
+								h3.dashboard__title.h3 Sessions Overview
+								.dashboard__time.mobile-hide
+									a.dashboard__variant.active(href="#") Today
+									a.dashboard__variant(href="#") 7d
+									a.dashboard__variant(href="#") 2w
+									a.dashboard__variant(href="#") 1m
+								.dashboard__field.field.mobile-show
+									.field__wrap
+										select.field__select.select
+											option Today
+											option 7d
+											option 2w
+											option 1m
+								button.dashboard__btn.btn.btn_green.btn_small.mobile-hide
+									+i('download')
+									span.btn__text Download
+							.dashboard__chart.dashboard__chart_sessions-overview
+								div#chart-sessions-overview
+					.dashboard__row
+						.dashboard__col.dashboard__col_w50
+							.dashboard__head
+								h4.dashboard__title.h4 New Users
+								.dashboard__field.field
+									.field__wrap
+										select.field__select.select
+											option This Month
+											option This Week
+											option Today
+							.dashboard__line
+								.dashboard__counter 1,501m
+								.dashboard__chart.dashboard__chart_new-users
+									div#chart-new-users
+						.dashboard__col.dashboard__col_w50
+							.dashboard__head
+								h4.dashboard__title.h4 Bounce Rate
+								.dashboard__field.field
+									.field__wrap
+										select.field__select.select
+											option This Month
+											option This Week
+											option Today
+							.dashboard__line
+								.dashboard__counter 0.66%
+								.dashboard__chart.dashboard__chart_bounce-rate
+									div#chart-bounce-rate
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.widgets__item
+					.widgets__title.h2 Audience
+					.widgets__list
+						.widgets__card
+							.widgets__company
+								.widgets__logo
+									img(src="img/logo-windows.png" alt="")
+								.widgets__desc
+									.widgets__category Top Platform
+									.widgets__brand.h4 Windows
+							.widgets__counter 76%
+							.widgets__info Sessions
+						.widgets__card
+							.widgets__company
+								.widgets__logo
+									img(src="img/logo-chrome.png" alt="")
+								.widgets__desc
+									.widgets__category Top Browser
+									.widgets__brand.h4 Chrome
+							.widgets__counter 68%
+							.widgets__info Sessions
+						.widgets__card
+							.widgets__company
+								.widgets__logo
+									img(src="img/logo-windows.png" alt="")
+								.widgets__desc
+									.widgets__category Top Platform
+									.widgets__brand.h4 Windows
+							.widgets__counter 76%
+							.widgets__info Sessions
+						.widgets__card
+							.widgets__company
+								.widgets__logo
+									img(src="img/logo-chrome.png" alt="")
+								.widgets__desc
+									.widgets__category Top Browser
+									.widgets__brand.h4 Chrome
+							.widgets__counter 68%
+							.widgets__info Sessions
+				.widgets__item
+					.widgets__title.h2 Realtime
+					.widgets__number 289
+					.widgets__text Active Users
+				.widgets__item
+					.widgets__title.h2 Language
+					.statistics
+						.statistics__item
+							.statistics__head
+								.statistics__info English
+								.statistics__percent 43%
+							.statistics__line
+								.statistics__progress.bg-yellow(style="width: 43%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info Chinese
+								.statistics__percent 38%
+							.statistics__line
+								.statistics__progress.bg-green(style="width: 38%;")
+						.statistics__item
+							.statistics__head
+								.statistics__info Spanish
+								.statistics__percent 19%
+							.statistics__line
+								.statistics__progress.bg-red(style="width: 19%;")
+					a.widgets__all(href="#") See All
+						+i('arrow-right')
+
+
+
+
+

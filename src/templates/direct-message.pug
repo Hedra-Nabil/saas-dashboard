@@ -1,0 +1,206 @@
+---
+title: Direct message
+---
+extends layouts/_layout
+block content
+	.page
+		+sidebar('', 'active')
+		+notifications
+		+profile
+		.page__container
+			.chat
+				+header(true)
+				.chat__sidebar
+					.nav.js-nav
+						.nav__head.js-nav-head Chat
+						.nav__body.js-nav-body
+							a.nav__link(href="inbox.html") Inbox
+					.chat__bg.bg.js-bg
+					.chat__container
+						.chat__item.mobile-hide
+							.chat__category Started
+							.chat__group
+								a.chat__link(href="#") # Welcome
+								a.chat__link(href="#") # What's New
+						.chat__item.mobile-hide
+							.chat__category Channels
+								a.chat__plus(href='#')
+									+i('plus')
+							.chat__group
+								a.chat__link.new(href="#") # Announcements
+									.chat__counter 1
+								a.chat__link(href="#") # Sales
+								a.chat__link.new(href="#") # Marketing
+									.chat__counter 3
+								a.chat__link(href="#") # Analytics
+								a.chat__link(href="#") # Accounting
+						.chat__item
+							.chat__category Direct Messages
+								a.chat__plus(href='#')
+									+i('plus')
+							.chat__group
+								a.chat__user.new(href="#")
+									.chat__ava
+										img(src="img/ava-1.png" alt="")
+									.chat__man Cammy Hedling
+									.chat__counter 1
+								a.chat__user.active(href="#")
+									.chat__ava
+										img(src="img/ava-2.png" alt="")
+									.chat__man Gunther Ackner
+								a.chat__user(href="#")
+									.chat__ava
+										img(src="img/ava-3.png" alt="")
+									.chat__man Margie Jutten
+								a.chat__user.new(href="#")
+									.chat__ava
+										img(src="img/ava-4.png" alt="")
+									.chat__man Hubert Franck
+									.chat__counter 1
+								a.chat__user(href="#")
+									.chat__ava
+										img(src="img/ava-5.png" alt="")
+									.chat__man Meysam Nassour
+				.messenger
+					+header(true)
+					.messenger__head
+						button.messenger__back
+							+i('arrow-prev')
+						.messenger__profile
+							.messenger__ava.online
+								img(src="img/ava-2.png" alt="")
+							.messenger__details
+								.messenger__user Gunther Ackner
+								.messenger__status Online
+						.messenger__actions
+							button.messenger__action
+								+i('star')
+							+dropdown
+					.messenger__list
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-10.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Devin Wong
+									.messenger__time 4min
+								.messenger__text Hey Gunther! Could you please send me the photos again?
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-2.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Gunther Ackner
+									.messenger__time 4min
+								.messenger__gallery
+									.messenger__preview
+										img(src="img/messenger-pic-1.png" alt="")
+									.messenger__preview
+										img(src="img/messenger-pic-2.png" alt="")
+									.messenger__preview
+										img(src="img/messenger-pic-3.png" alt="")
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-10.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Devin Wong
+									.messenger__time 4min
+								.messenger__text Looks awesome, thanks for sharing! 
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-2.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Devin Wong
+									.messenger__time 4min
+								.sounds
+									.sounds__item
+										button.sounds__play
+										.sounds__line
+											.sounds__progress(style="width: 0%;")
+										.sounds__time 0:06
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-10.png" alt="")
+							.messenger__details
+								.messenger__line
+									.messenger__user Devin Wong
+									.messenger__time 4min
+								.messenger__text Of course, let's schedule something! 
+						.messenger__item
+							.messenger__ava
+								img(src="img/ava-2.png" alt="")
+							.messenger__details
+								.messenger__spelling
+									span
+									span
+									span
+					.messenger__control.messenger__control_sound
+						.messenger__form
+							button.messenger__add
+								+i('microphone')
+							input.messenger__input(type="text" placeholder="Voice recording…")
+							.messenger__duration 0:26
+							button.messenger__send
+								+i('send')
+		.widgets
+			.widgets__wrapper
+				button.widgets__close
+					+i('close')
+				.details
+					.details__profile
+						.details__ava
+							img(src="img/ava-big.png" alt="")
+						.details__man Gunther Ackner
+						.details__position Data Engineer
+					.details__list
+						.details__item
+							.details__icon
+								+i('place')
+							.details__box
+								.details__category Location
+								.details__text San Francisco, CA
+						.details__item
+							.details__icon
+								+i('clock')
+							.details__box
+								.details__category Local Time
+								.details__text 04:02 PM
+						.details__item
+							.details__icon
+								+i('email')
+							.details__box
+								.details__category Email
+								.details__text gunther.ackner@mail.com
+						.details__item
+							.details__icon
+								+i('mobile')
+							.details__box
+								.details__category Phone
+								.details__text +1 2345 67890
+				.widgets__item
+					.widgets__title.h2 Attachments
+					.widgets__list.widgets__list_files
+						.widgets__card
+							.widgets__logo
+								img(src="img/file-xl.svg" alt="")
+							.widgets__file Analytics_report
+							.widgets__size 12mb Spreadsheet file
+						.widgets__card
+							.widgets__logo
+								img(src="img/file-word.svg" alt="")
+							.widgets__file Feedback_03
+							.widgets__size 6mb Text file
+						.widgets__card
+							.widgets__logo
+								img(src="img/file-xl.svg" alt="")
+							.widgets__file Analytics_report
+							.widgets__size 12mb Spreadsheet file
+						.widgets__card
+							.widgets__logo
+								img(src="img/file-word.svg" alt="")
+							.widgets__file Feedback_03
+							.widgets__size 6mb Text file
+					a.widgets__all(href="#") See All
+						+i('arrow-right')

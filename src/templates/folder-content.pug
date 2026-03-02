@@ -1,0 +1,134 @@
+---
+title: File manager
+---
+extends layouts/_layout
+block content
+	.page.js-page
+		+sidebar('', '', '', 'active')
+		+notifications
+		+profile
+		.manager
+			.manager__sidebar
+				.nav.js-nav
+					.nav__head.js-nav-head Folder Content
+					.nav__body.js-nav-body
+						a.nav__link(href="activity.html") Activity
+						a.nav__link(href="file-manager.html") File Manager
+						a.nav__link(href="file-upload.html") File Upload
+						a.nav__link(href="boards.html") Boards
+				.manager__bg.bg.js-bg
+				.manager__category Folders
+					a.manager__plus(href='#')
+						+i('plus')
+				.manager__menu
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder.svg" alt="")
+						.manager__text Weekly Reports
+					a.manager__item.active(href="#")
+						.manager__folder
+							img(src="img/folder-profile.svg" alt="")
+						.manager__text Resources
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder-profile.svg" alt="")
+						.manager__text Client Assets
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder.svg" alt="")
+						.manager__text Project Overview
+					a.manager__item(href="#")
+						.manager__folder
+							img(src="img/folder-profile.svg" alt="")
+						.manager__text Contracts
+			.manager__container
+				+header
+				.manager__wrapper
+					.manager__head
+						ul.manager__breadcrumbs
+							li
+								a.manager__link(href="#") Main Library
+									+i('arrow-next')
+							li Resources
+						.manager__control
+							.manager__field.field
+								.field__wrap
+									select.field__select.select
+										option Name
+										option This Week
+										option Today
+							+dropdown
+					.manager__body
+						.manager__section.mobile-hide
+							.manager__title.h2 Recent Files
+							.files
+								.files__group
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-word.svg" alt="")
+										.files__details
+											.files__name Feedback_03
+											.files__size 12mb
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-xl.svg" alt="")
+										.files__details
+											.files__name Weekly_Data
+											.files__size 6mb
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-sketch.svg" alt="")
+										.files__details
+											.files__name Landing_Page_Final
+											.files__size 386mb Sketch file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-presentation.svg" alt="")
+										.files__details
+											.files__name Presentation
+											.files__size 12mb
+						.manager__section
+							.manager__title.h2 Files
+							.files
+								.files__group.files__group_cell
+									a.files__item.files__item_add(href="#")
+										.files__plus
+											+i('plus')
+										.files__text Drag and drop your files <br>here, or browse
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-word.svg" alt="")
+										.files__name Feedback_03
+										.files__size 6mb Text file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-xl.svg" alt="")
+										.files__name Analytics_report
+										.files__size 12mb Spreadsheet file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-sketch.svg" alt="")
+										.files__name Landing_Page_Final
+										.files__size 386mb Sketch file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-xl.svg" alt="")
+										.files__name Weekly_Data
+										.files__size 12mb Spreadsheet file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-sketch.svg" alt="")
+										.files__name App_Screens
+										.files__size 6mb Text file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-presentation.svg" alt="")
+										.files__name Customer_Presentation
+										.files__size 12mb Spreadsheet file
+									a.files__item(href="#")
+										.files__icon
+											img(src="img/file-word.svg" alt="")
+										.files__name Meeting_Notes
+										.files__size 6mb Text file
+									
+									

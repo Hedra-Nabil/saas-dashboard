@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Index Page</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+    <link rel="manifest" href="img/site.webmanifest">
+    <link rel="mask-icon" href="img/safari-pinned-tab.svg" color="#5bbad5">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="SaaS Dashboard - HTML">
+    <!--Twitter Card data-->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@ui8">
+    <meta name="twitter:title" content="SaaS Dashboard - HTML">
+    <meta name="twitter:description" content="Production-ready dashboard templates for your next SaaS project.">
+    <meta name="twitter:creator" content="@ui8">
+    <meta name="twitter:image" content="https://ui8-saas-dashboard.herokuapp.com/img/twitter-card.jpg">
+    <!--Open Graph data-->
+    <meta property="og:title" content="SaaS Dashboard - HTML">
+    <meta property="og:type" content="Article">
+    <meta property="og:url" content="https://ui8-saas-dashboard.herokuapp.com">
+    <meta property="og:image" content="https://ui8-saas-dashboard.herokuapp.com/img/fb-og-image.jpg">
+    <meta property="og:description" content="Production-ready dashboard templates for your next SaaS project.">
+    <meta property="og:site_name" content="SaaS Dashboard - HTML">
+    <meta property="fb:admins" content="132951670226590">
+    <link rel="stylesheet" media="all" href="css/app.css">
+    <script>
+      var viewportmeta = document.querySelector('meta[name="viewport"]');
+      if (viewportmeta)
+      {
+        if (screen.width < 375)
+        {
+          var newScale = screen.width / 375;
+          viewportmeta.content = 'width=375, minimum-scale=' + newScale + ', maximum-scale=1.0, user-scalable=no, initial-scale=' + newScale + '';
+        }
+        else
+        {
+          viewportmeta.content = 'width=device-width, maximum-scale=1.0, initial-scale=1.0';
+        }
+      }
+
+    </script>
+  </head>
+  <body>
+    <script>
+      console.log(localStorage.getItem('darkMode'));
+      if (localStorage.getItem('darkMode') === "on")
+      {
+        document.body.classList.add("dark");
+        document.addEventListener("DOMContentLoaded", function()
+        {
+          document.querySelector('.js-switch-theme input').checked = true;
+        });
+      }
+
+    </script>
+    <div style="max-width: 1000px; margin: 0 auto;">
+      <ul style="padding: 80px 20px;">
+        <li style="margin-bottom: 10px;"><a href="dashboard.html">dashboard</a></li>
+        <li style="margin-bottom: 10px;"><a href="realtime.html">realtime</a></li>
+        <li style="margin-bottom: 10px;"><a href="audience.html">audience</a></li>
+        <li style="margin-bottom: 10px;"><a href="trafic-source.html">trafic-source</a></li>
+        <li style="margin-bottom: 10px;"><a href="group-chat.html">group-chat</a></li>
+        <li style="margin-bottom: 10px;"><a href="direct-message.html">direct-message</a></li>
+        <li style="margin-bottom: 10px;"><a href="inbox.html">inbox</a></li>
+        <li style="margin-bottom: 10px;"><a href="calendar.html">calendar</a></li>
+        <li style="margin-bottom: 10px;"><a href="appointments.html">appointments</a></li>
+        <li style="margin-bottom: 10px;"><a href="activity.html">activity</a></li>
+        <li style="margin-bottom: 10px;"><a href="file-manager.html">file-manager</a></li>
+        <li style="margin-bottom: 10px;"><a href="folder-content.html">folder-content</a></li>
+        <li style="margin-bottom: 10px;"><a href="file-upload.html">file-upload</a></li>
+        <li style="margin-bottom: 10px;"><a href="boards.html">boards</a></li>
+        <li style="margin-bottom: 10px;"><a href="contacts.html">contacts</a></li>
+        <li style="margin-bottom: 10px;"><a href="settings.html">settings</a></li>
+        <li style="margin-bottom: 10px;"><a href="search.html">search</a></li>
+        <li style="margin-bottom: 10px;"><a href="login.html">login</a></li>
+        <li style="margin-bottom: 10px;"><a href="sign-up.html">sign-up</a></li>
+        <li style="margin-bottom: 10px;"><a href="password-recovery.html">password-recovery</a></li>
+      </ul>
+    </div><!-- scripts-->
+    <script src="js/lib/jquery.min.js"></script>
+    <script src="js/lib/svg4everybody.min.js"></script>
+    <script src="js/lib/apexcharts.min.js"></script>
+    <script src="js/lib/jquery.nice-select.min.js"></script>
+    <script src="js/lib/jquery-ui.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/charts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+.tasks
+	&__section
+		+nl
+			margin-bottom: 60px
+			+m
+				margin-bottom: 42px
+	&__title
+		margin-bottom: 30px
+		+m
+			margin-bottom: 20px
+	&__list
+		display: flex
+		flex-wrap: wrap
+		margin: -30px 0 0 -30px
+		+t
+			margin: -18px 0 0 -18px 
+		+m
+			display: block
+			margin: 0
+	&__item
+		position: relative
+		flex: 0 0 calc(50% - 30px)
+		width: calc(50% - 30px) 
+		margin: 30px 0 0 30px
+		padding: 20px 20px 20px 40px 
+		background: $white
+		border-radius: 12px
+		transition: background .2s 
+		+t
+			flex: 0 0 calc(50% - 18px)
+			width: calc(50% - 18px)
+			margin: 18px 0 0 18px 
+			padding: 18px 18px 18px 30px  
+		+m
+			width: 100%
+			margin: 0 
+			+nl
+				margin-bottom: 18px
+		&:hover
+			background: $blue 
+			color: $white  
+	&__bg
+		position: absolute
+		top: 10px
+		left: 20px
+		bottom: 10px
+		width: 5px
+		border-radius: 5px 
+		+t
+			left: 10px 
+	.dropdown
+		position: absolute
+		top: 20px
+		right: 20px
+		+t
+			top: 18px
+			right: 15px
+	.dropdown__head
+		width: 18px
+		height: 18px
+		.icon
+			font-size: 18px
+	&__item:hover .dropdown__head .icon
+		fill: $white
+	&__info
+		margin-bottom: 18px
+		padding-right: 35px
+		+h3
+	&__text
+		margin-bottom: 26px
+		+body-small
+		color: $gray
+		transition: color .2s
+	&__item:hover &__text
+		color: $white 
+	&__line
+		display: flex
+		align-items: center
+	&__users
+		display: flex
+		margin-right: auto
+	&__user
+		flex-shrink: 0 
+		width: 28px
+		height: 28px
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 9px   
+		+nf
+			margin-left: -5px
+	&__control
+		display: flex
+		align-items: center
+	&__files
+		display: flex
+		align-items: center
+		margin-right: 20px
+		+display
+		color: $gray 
+		transition: color .2s 
+		+t
+			margin-right: 15px
+			color: $black 
+		.icon
+			margin-right: 5px
+			font-size: 8px
+			fill: $gray
+			transition: fill .2s
+	&__item:hover &__files
+		color: $white
+		.icon
+			fill: $white
+	&__status
+		padding: 6px 10px
+		border-radius: 4px
+		background: $border  
+		+display
+		transition: background .2s 
+		.icon
+			margin-right: 5px
+			font-size: 12px
+			fill: $green
+			transition: fill .2s
+	&__item:hover &__status
+		background: rgba($white, .2)
+		.icon
+			fill: $white 
+	&__btn
+		height: 70px
+		margin: 30px 0 0 30px
+		padding: 0 25px 
+		+h3 
+		+t
+			height: 60px
+			margin: 18px 0 0 18px
+		+m
+			min-width: 100% 
+			margin: 0
+
++dark
+	.tasks
+		&__item
+			background: $dark
+			&:hover
+				background: $blue
+		&__files
+			color: $gray-dark
+			.icon
+				fill: $gray-dark
+		&__text
+			color: $gray-dark 

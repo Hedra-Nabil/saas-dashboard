@@ -1,0 +1,71 @@
+.statistics
+	&__item
+		+nl
+			margin-bottom: 30px
+			+m
+				margin-bottom: 24px
+	&__head
+		display: flex
+		align-items: center
+		margin-bottom: 10px
+		+m
+			margin-bottom: 6px
+	&__info
+		margin-right: auto
+		+display
+	&__percent
+		font-weight: 700 
+	&__line
+		position: relative
+		height: 10px
+		border-radius: 5px
+		background: rgba($black, .2)
+	&__progress
+		position: absolute
+		top: 0
+		left: 0
+		bottom: 0
+		background: $white 
+		border-radius: 5px 
+	&__box
+		display: flex
+		align-items: center
+		padding-bottom: 15px
+		&:first-child
+			padding-top: 0
+		&:last-child
+			padding-bottom: 0
+		+nl
+			margin-bottom: 15px
+			border-bottom: 1px solid $border
+	&__company
+		display: flex
+		align-items: center
+		padding-right: 20px
+		+display
+	&__logo
+		flex-shrink: 0
+		width: 28px
+		margin-right: 10px 
+	&__view
+		display: flex
+		align-items: center
+		flex-shrink: 0 
+		width: 180px
+		margin-left: auto
+		+m
+			width: 130px
+	&__view &__line
+		flex-grow: 1
+	&__view &__percent
+		width: 50px
+		text-align: right
+	&__box &__line
+		background: rgba($gray, .2) 
+
++dark
+	.statistics
+		&__box
+			border-color: $border-dark 
+
+

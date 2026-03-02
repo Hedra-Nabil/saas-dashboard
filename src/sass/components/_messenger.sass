@@ -1,0 +1,349 @@
+.messenger
+	flex-grow: 1
+	height: 100vh 
+	padding: 40px 65px 
+	overflow: auto
+	+w
+		padding: 40px
+	+t
+		position: fixed
+		top: 0
+		left: 0
+		right: 0
+		bottom: 0
+		height: auto
+		z-index: 30
+		background: $gray-light
+		visibility: hidden
+		opacity: 0
+		transition: all .2s
+		&.visible
+			visibility: visible
+			opacity: 1
+	+m
+		padding: 24px 18px 140px
+	.header
+		margin-bottom: 40px
+		+t
+			display: none
+	&__back
+		display: none
+		flex-shrink: 0 
+		width: 38px
+		height: 38px
+		margin-right: 24px
+		border-radius: 12px
+		background: $blue
+		font-size: 0
+		.icon
+			font-size: 14px
+			fill: $white
+		+t
+			display: inline-block
+		+m
+			margin-right: 12px
+	&__head
+		display: flex
+		align-items: center
+		margin-bottom: 40px
+		padding-right: 10px
+		padding-bottom: 20px
+		border-bottom: 1px solid $border
+		+m
+			margin-bottom: 24px 
+	&__title
+		margin-right: auto
+		+m
+			font-size: 22px
+	&__actions
+		display: flex
+		align-items: center
+		flex-shrink: 0 
+		margin-left: 16px
+		+m
+			margin-right: -18px
+	&__action
+		flex-shrink: 0 
+		width: 28px
+		height: 28px
+		font-size: 0
+		.icon
+			font-size: 28px
+			fill: $gray
+			transition: fill .2s
+			+m
+				font-size: 16px
+		&:hover .icon
+			fill: $blue
+		+nl
+			margin-right: 40px
+			+m
+				margin-right: 10px
+	&__list
+		margin-bottom: 70px
+		+m
+			margin-bottom: 0
+	&__item
+		display: flex
+		+nl
+			margin-bottom: 40px
+			+m
+				margin-bottom: 32px
+	&__ava
+		flex-shrink: 0
+		width: 38px
+		height: 38px
+		margin-right: 15px
+		img
+			width: 100%
+			min-height: 100%
+			border-radius: 12px
+	&__details
+		flex-grow: 1
+		padding-top: 10px
+	&__line
+		display: flex
+		flex-wrap: wrap
+	&__user
+		margin-right: 10px
+		+h4
+	&__time
+		+body-small
+		color: $gray
+	&__text
+		margin-top: 10px
+		color: $gray
+	.files,
+	.sounds
+		margin-top: 10px
+	&__gallery
+		display: flex
+		flex-wrap: wrap
+		align-items: center
+		margin: 10px 0 -10px -10px
+	&__preview
+		flex-shrink: 0
+		width: 80px 
+		margin: 0 0 10px 10px 
+		img
+			border-radius: 8px  
+	&__load
+		position: relative
+		height: 25px
+		margin-bottom: 15px
+		border-radius: 6px
+		background: rgba($green, .2) 
+		+body-small
+		color: $white 
+		+m
+			margin: 32px 0 0
+	&__progress
+		position: absolute
+		top: 0
+		left: 0
+		bottom: 0
+		display: flex
+		align-items: center
+		justify-content: space-between
+		padding: 0 10px 
+		border-radius: 6px 
+		background: $green 
+	&__close
+		position: absolute
+		top: 50%
+		right: 10px
+		transform: translateY(-50%)
+		font-size: 0
+		.icon
+			font-size: 9px
+			transition: transform .2s
+		&:hover .icon
+			transform: rotate(90deg)
+	&__control
+		position: relative
+		+m
+			position: fixed
+			left: 0
+			right: 0
+			bottom: 0
+			padding: 25px 28px
+			border-radius: 32px 32px 0 0 
+			background: $blue
+	&__form
+		position: relative
+	&__input
+		width: 100%
+		height: 58px
+		padding: 0 63px
+		background: $white
+		border-radius: 12px
+		font-size: 14px
+		+display
+		color: $gray
+		+placeholder
+			color: $gray
+	&__control_sound &__input
+		padding-left: 140px
+		+m
+			padding-left: 110px
+	&__add
+		position: absolute
+		top: 50%
+		left: 10px
+		transform: translateY(-50%)
+		width: 38px
+		height: 38px
+		border-radius: 12px
+		background: $blue 
+		font-size: 0
+		.icon
+			font-size: 14px
+			fill: $white 
+			transition: transform .2s
+			&-microphone
+				font-size: 18px
+		&:hover .icon
+			transform: rotate(90deg)
+	&__smile,
+	&__send
+		position: absolute
+		top: 0
+		right: 0
+		bottom: 0
+		width: 58px
+		font-size: 0
+		.icon
+			transition: fill .2s 
+	&__smile
+		.icon
+			font-size: 18px
+			fill: $gray
+		&:hover .icon
+			fill: $blue
+	&__send
+		.icon
+			font-size: 16px
+			fill: $blue
+		&:hover .icon
+			fill: darken($blue, 10)
+	&__profile
+		display: flex
+		align-items: center
+		margin-right: auto
+		padding-right: 20px
+		+m
+			padding-right: 10px
+	&__profile &__ava
+		position: relative
+		width: 48px
+		height: 48px
+		+m
+			width: 38px
+			height: 38px
+		&.online
+			&:before
+				content: "" 
+				position: absolute
+				top: -3px
+				right: -3px
+				width: 14px
+				height: 14px
+				border-radius: 50% 
+				background: $green
+				border: 2px solid $white
+	&__profile &__details
+		padding: 0
+	&__profile &__user
+		+h2
+		+m
+			font-size: 16px
+	&__status
+		+display
+		color: $gray 
+	&__spelling
+		display: flex
+		align-items: center
+		margin-top: 6px
+		span
+			width: 7px
+			height: 7px
+			border-radius: 50% 
+			background: $gray
+			opacity: .2 
+			animation: bg-dot .9s ease-in-out infinite
+			&:first-child
+				animation-delay: .3s 
+			&:nth-child(2)
+				animation-delay: .6s 
+			&:nth-child(3)
+				animation-delay: .9s
+			+nl
+				margin-right: 5px
+	&__duration
+		position: absolute
+		top: 50%
+		left: 63px
+		transform: translateY(-50%)
+		padding-left: 17px
+		+display
+		+m
+			left: 55px
+		&:before
+			content: ""
+			position: absolute
+			top: 50%
+			left: 2px
+			width: 8px
+			height: 8px
+			transform: translateY(-50%)
+			border-radius: 50%
+			background: $red
+			box-shadow: 0 0 0 2px rgba($red, .2)   
+			 
+
+@keyframes bg-dot
+	0%
+		opacity: .8
+	100%
+		opacity: .2
+		
++dark
+	.messenger
+		+t
+			background: $black
+		&__head
+			border-color: $border-dark 
+		&__action
+			.icon
+				fill: $gray-dark
+			&:hover .icon
+				fill: $white
+		&__time,
+		&__text
+			color: $gray-dark
+		&__close .icon
+			fill: $white
+		&__input
+			background: $dark
+			color: $white 
+			+m
+				background: $white
+				color: $black  
+			+placeholder
+				color: $gray-dark
+				+m
+					color: $gray 
+		&__smile
+			.icon
+				fill: $gray-dark
+				+m
+					fill: $gray
+			&:hover .icon
+				fill: $white
+				+m
+					fill: $blue
+		&__status
+			color: $gray-dark 
+
+
+

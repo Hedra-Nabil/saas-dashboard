@@ -1,0 +1,121 @@
+---
+title: Settings
+---
+extends layouts/_layout
+block content
+	.page
+		+sidebar('', '', '', '', '', 'active')
+		+notifications
+		+profile
+		.settings
+			.settings__sidebar
+				.settings__head
+					.settings__stage.h1 Settings
+					button.settings__close
+						+i('close')
+				.header
+					.header__top
+						.header__title.h1 Settings
+						.header__control
+							a.header__user(href="#")
+								.header__ava
+									img(src="img/ava.jpg" alt="")
+							a.header__notifications(href="#")
+								+i('bell')
+					form.header__search
+						input.header__input(type="text" placeholder="Search for a stats…")
+						button.header__open
+							+i('search')
+				.settings__menu
+					a.settings__link.active(href="#")
+						.settings__icon
+							+i('profile')
+						.settings__text My Account
+						.settings__arrow
+							+i('arrow-next')
+					a.settings__link(href="#")
+						.settings__icon
+							+i('bell')
+						.settings__text Notifications
+						.settings__arrow
+							+i('arrow-next')
+					a.settings__link(href="#")
+						.settings__icon
+							+i('lock')
+						.settings__text Security & Privacy
+						.settings__arrow
+							+i('arrow-next')
+					a.settings__link(href="#")
+						.settings__icon
+							+i('media')
+						.settings__text Messages & Media
+						.settings__arrow
+							+i('arrow-next')
+					a.settings__link(href="#")
+						.settings__icon
+							+i('theme')
+						.settings__text Theme Customization
+						.settings__arrow
+							+i('arrow-next')
+					a.settings__link(href="#")
+						.settings__icon
+							+i('help')
+						.settings__text Help
+						.settings__arrow
+							+i('arrow-next')
+			.settings__container
+				+header
+				.settings__title.h2 Account Informations
+				.settings__profile
+					.settings__ava
+						img(src="img/ava-settings.png" alt="")
+					.settings__details
+						.settings__category Profile Picture
+						.settings__control
+							.settings__load
+								+i('media')
+								input.settings__file(type="file")
+								button.settings__btn.btn.btn_blue Replace
+							button.settings__btn.btn.btn_border
+								+i('trash')
+								span.btn__text Delete
+				.settings__form
+					.settings__category Basic Information
+					.settings__fieldset
+						.settings__group
+							.settings__row
+								.settings__field.field
+									.field__label Fisrt Name
+									.field__wrap
+										input.field__input(type="text")
+								.settings__field.field
+									.field__label Last Name
+									.field__wrap
+										input.field__input(type="text")
+							.settings__row
+								.settings__field.field
+									.field__label Email
+									.field__wrap
+										input.field__input(type="email")
+								.settings__field.field
+									.field__label Role
+									.field__wrap
+										input.field__input(type="text")
+						.settings__group
+							.settings__row
+								.settings__field.field
+									.field__label Location
+									.field__wrap
+										input.field__input(type="text")
+								.settings__field.field
+									.field__label Timezone
+									.field__wrap
+										input.field__input(type="text")
+							.settings__row
+								.settings__field.field
+									.field__label Phone Number
+									.field__wrap
+										input.field__input(type="tel")
+					button.settings__btn.btn.btn_green Save Changes
+								
+				

@@ -1,0 +1,114 @@
+.h1,
+.h2,
+.h3,
+.h4
+	font-weight: 700 
+
+.h1
+	font-size: 30px
+	line-height: (36/30)
+
+.h2
+	font-size: 22px
+	line-height: (30/22)
+
+.h3
+	font-size: 16px
+	line-height: (22/16)
+
+.h4
+	font-size: 14px
+	line-height: (20/14)
+
+.color
+	&-blue
+		color: $blue
+	&-red
+		color: $red 
+
+.bg
+	&-blue
+		background: $blue
+		&-opacity
+			background: rgba($blue, .2)
+			.icon
+				fill: $blue
+	&-red
+		background: $red
+		&-opacity
+			background: rgba($red, .2) 
+			.icon
+				fill: $red
+	&-green
+		background: $green
+		&-opacity
+			background: rgba($green, .2)
+			.icon
+				fill: $green
+	&-yellow
+		background: $yellow
+		&-opacity
+			background: rgba($yellow, .2)
+			.icon
+				fill: $yellow
+	&-white
+		background: $white
+		&-opacity
+			background: rgba($white, .2)
+	&-black
+		background: $black 
+			
+.text
+	&-right
+		text-align: right
+	&-center
+		text-align: center
+	&-uppercase
+		text-transform: uppercase
+
+.m-auto
+	margin: auto
+.ml-auto
+	margin-left: auto
+.mr-auto
+	margin-right: auto
+
+.align
+	&-baseline
+		align-items: baseline
+
+.desktop
+	&-hide
+		+d
+			display: none !important
+	&-show
+		display: none !important
+		+d
+			display: block !important
+	&-text-right
+		+d
+			text-align: right !important
+
+.tablet
+	&-hide
+		+t
+			display: none !important
+	&-show
+		display: none !important
+		+t
+			display: block !important
+	&-text-right
+		+t
+			text-align: right !important
+			
+.mobile
+	&-hide
+		+m
+			display: none !important
+	&-show
+		display: none !important
+		+m
+			display: block !important
+	&-text-right
+		+m
+			text-align: right !important
